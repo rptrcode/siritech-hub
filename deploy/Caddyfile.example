@@ -1,0 +1,21 @@
+# Example Caddy configuration for serving the SiriTech showcase portal at https://siritech.cc
+# Copy the site files (or sync this repo) to /var/www/siritech on your OCI host.
+
+siritech.cc, www.siritech.cc {
+    @www host www.siritech.cc
+    redir @www https://siritech.cc{uri} permanent
+
+    root * /var/www/siritech
+    encode zstd gzip
+
+    header {
+        X-Content-Type-Options nosniff
+        Referrer-Policy strict-origin-when-cross-origin
+    }
+
+    # Prevent stale catalog caching when adding new apps
+    @catalog path /data/apps.json
+    header @catalog Cache-Control "no-cache, must-revalidate"
+
+    file_server
+}

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <linearGradient id="n-bg" x1="0" y1="0" x2="1200" y2="750" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1815"/>
+      <stop offset="100%" stop-color="#102520"/>
+    </linearGradient>
+    <linearGradient id="n-accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#n-bg)"/>
+
+  <text x="56" y="76" fill="#34d399" font-family="system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="1.4">ನಿಧಿ · NIDHI PERSONAL FINANCE FOR INDIA</text>
+  <text x="56" y="116" fill="#ffffff" font-family="system-ui, sans-serif" font-size="32" font-weight="700">Credit Cards, Monthly Quotas &amp; SMS Parser</text>
+
+  <!-- Summary KPI Row -->
+  <g font-family="system-ui, sans-serif">
+    <rect x="56" y="148" width="346" height="130" rx="20" fill="#132d27" stroke="#10b981" stroke-opacity="0.35"/>
+    <text x="82" y="186" fill="#94a3b8" font-size="14">NET WORTH (INR)</text>
+    <text x="82" y="232" fill="#ffffff" font-size="34" font-weight="700">₹ 24,86,420</text>
+    <text x="82" y="260" fill="#34d399" font-size="13">▲ +4.2% this quarter · 4 Banks + Wallets</text>
+
+    <rect x="427" y="148" width="346" height="130" rx="20" fill="#132d27" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="453" y="186" fill="#94a3b8" font-size="14">CREDIT CARD UTILIZATION</text>
+    <text x="453" y="232" fill="#ffffff" font-size="34" font-weight="700">18.4%</text>
+    <rect x="453" y="248" width="290" height="8" rx="4" fill="#ffffff" fill-opacity="0.1"/>
+    <rect x="453" y="248" width="94" height="8" rx="4" fill="url(#n-accent)"/>
+
+    <rect x="798" y="148" width="346" height="130" rx="20" fill="#132d27" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="824" y="186" fill="#94a3b8" font-size="14">UPCOMING BILL REMINDERS</text>
+    <text x="824" y="232" fill="#fbbf24" font-size="34" font-weight="700">3 Due Soon</text>
+    <text x="824" y="260" fill="#cbd5e1" font-size="13">BESCOM · Fiber Broadband · Vehicle PUC</text>
+  </g>
+
+  <!-- Left: SMS Auto-Parser -->
+  <rect x="56" y="304" width="530" height="392" rx="22" fill="#132d27" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="86" y="348" fill="#ffffff" font-family="system-ui, sans-serif" font-size="20" font-weight="700">Indian Bank / UPI SMS Parser</text>
+  <rect x="84" y="370" width="474" height="106" rx="14" fill="#0c1d19" stroke="#10b981" stroke-opacity="0.3"/>
+  <text x="104" y="402" fill="#94a3b8" font-family="monospace" font-size="13">Spent Rs.1,450.00 on HDFC Card xx4821</text>
+  <text x="104" y="426" fill="#94a3b8" font-family="monospace" font-size="13">at BENGALURU METRO / UPI on 26-Dec.</text>
+  <text x="104" y="454" fill="#34d399" font-family="system-ui, sans-serif" font-size="13" font-weight="600">✓ Matched Card xx4821 · Auto-tagged #Commute</text>
+
+  <rect x="84" y="496" width="474" height="82" rx="14" fill="#183830"/>
+  <text x="106" y="530" fill="#ffffff" font-family="system-ui, sans-serif" font-size="16" font-weight="600">Amazon Pay · Paytm · PhonePe · FASTag</text>
+  <text x="106" y="556" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14">Unified cash, digital wallet &amp; bank transfer ledger</text>
+
+  <rect x="84" y="596" width="474" height="72" rx="14" fill="#183830"/>
+  <text x="106" y="628" fill="#ffffff" font-family="system-ui, sans-serif" font-size="16" font-weight="600">CSV / Excel Import + Encrypted Drive Backup</text>
+  <text x="106" y="652" fill="#6ee7b7" font-family="system-ui, sans-serif" font-size="13">Duplicate detection · SQLite online snapshots via age + rclone</text>
+
+  <!-- Right: Monthly Quotas & Vehicles -->
+  <rect x="614" y="304" width="530" height="392" rx="22" fill="#132d27" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="644" y="348" fill="#ffffff" font-family="system-ui, sans-serif" font-size="20" font-weight="700">Monthly Spending Quotas</text>
+
+  <g font-family="system-ui, sans-serif">
+    <text x="644" y="394" fill="#e2e8f0" font-size="15" font-weight="600">Groceries &amp; Essentials</text>
+    <text x="1014" y="394" fill="#34d399" font-size="14">₹12,400 / ₹18,000</text>
+    <rect x="644" y="408" width="470" height="12" rx="6" fill="#ffffff" fill-opacity="0.08"/>
+    <rect x="644" y="408" width="320" height="12" rx="6" fill="#10b981"/>
+
+    <text x="644" y="464" fill="#e2e8f0" font-size="15" font-weight="600">Fuel &amp; Car / Bike Service</text>
+    <text x="1024" y="464" fill="#38bdf8" font-size="14">₹4,850 / ₹8,000</text>
+    <rect x="644" y="478" width="470" height="12" rx="6" fill="#ffffff" fill-opacity="0.08"/>
+    <rect x="644" y="478" width="284" height="12" rx="6" fill="#38bdf8"/>
+
+    <text x="644" y="534" fill="#e2e8f0" font-size="15" font-weight="600">Utilities &amp; Bills</text>
+    <text x="1014" y="534" fill="#fbbf24" font-size="14">₹6,200 / ₹7,500</text>
+    <rect x="644" y="548" width="470" height="12" rx="6" fill="#ffffff" fill-opacity="0.08"/>
+    <rect x="644" y="548" width="388" height="12" rx="6" fill="#f59e0b"/>
+
+    <rect x="644" y="592" width="470" height="78" rx="14" fill="#183830" stroke="#10b981" stroke-opacity="0.3"/>
+    <text x="666" y="624" fill="#ffffff" font-size="15" font-weight="600">Android Biometric Keystore Auth</text>
+    <text x="666" y="648" fill="#94a3b8" font-size="13">Kotlin + Jetpack Compose · Self-hosted FastAPI on Desktop</text>
+  </g>
+</svg>

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="kn" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ಸಿರಿಟೆಕ್ (SiriTech) — siritech.cc ನಲ್ಲಿ ಹೋಸ್ಟ್ ಮಾಡಲಾದ ಆ್ಯಪ್‌ಗಳು</title>
+  <meta name="description" content="siritech.cc ನಲ್ಲಿ ಹೋಸ್ಟ್ ಮಾಡಲಾದ ಸಿರಿಟೆಕ್ ಆ್ಯಪ್ ಸಂಗ್ರಹ — ತರಂಗ, ಸ್ಮೃತಿ, ನಿಧಿ ಮತ್ತು ವಾಣಿ." />
+  <link rel="icon" type="image/svg+xml" href="assets/brand/siritech-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Kannada:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="SiriTech Home">
+        <img src="assets/brand/siritech-logo.svg" alt="SiriTech logo" class="brand-logo" width="38" height="38" />
+        <div class="brand-text">
+          <span class="brand-name" data-i18n="brandName">ಸಿರಿಟೆಕ್</span>
+          <span class="brand-domain">siritech.cc</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#apps" data-i18n="navApps">ಆ್ಯಪ್‌ಗಳು</a>
+        <a href="#gallery" data-i18n="navGallery">ಗ್ಯಾಲರಿ</a>
+        <a href="#architecture" data-i18n="navArchitecture">ವಿನ್ಯಾಸ</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn active" data-lang-btn="kn" aria-pressed="true">ಕನ್ನಡ</button>
+          <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
+        </div>
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle color theme" title="ಬೆಳಕು / ಕತ್ತಲೆ ಥೀಮ್ ಬದಲಿಸಿ">
+          <span class="theme-icon" aria-hidden="true">☀️</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-pill">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span data-i18n="heroPill">ಸ್ವಂತ-ಹೋಸ್ಟ್ ಆ್ಯಪ್ ಸಂಗ್ರಹ · siritech.cc</span>
+        </div>
+        <h1 class="hero-title">
+          <span data-i18n="heroTitleBefore">ದೈನಂದಿನ ಬದುಕಿಗೆ </span><span class="gradient-text" data-i18n="heroTitleHighlight">ಕಾಳಜಿಯಿಂದ ರೂಪಿಸಿದ</span><br />
+          <span data-i18n="heroTitleAfter">ಸ್ವಂತ-ಹೋಸ್ಟ್ ಆ್ಯಪ್‌ಗಳು.</span>
+        </h1>
+        <p id="siteDescription" class="hero-subtitle">
+          ಆಕಾಶವಾಣಿ ರೇಡಿಯೋ, ವೈಯಕ್ತಿಕ ದಿನಚರಿ, ಭಾರತೀಯ ಹಣಕಾಸು ನಿರ್ವಹಣೆ ಮತ್ತು ಸ್ಮಾರ್ಟ್ ಹೋಮ್ ಆಡಿಯೋಗಾಗಿ ರೂಪಿಸಿದ ಖಾಸಗಿ, ವೇಗವಾದ ಕನ್ನಡ-ಮೂಲದ ಆ್ಯಪ್ ಸಂಗ್ರಹ.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#apps" class="btn btn-primary" data-i18n="ctaExplore">ಆ್ಯಪ್‌ಗಳನ್ನು ನೋಡಿ</a>
+          <a href="#gallery" class="btn btn-secondary" data-i18n="ctaGallery">ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಗ್ಯಾಲರಿ</a>
+        </div>
+
+        <div id="heroStats" class="hero-stats" aria-label="Suite statistics">
+          <!-- Populated dynamically from data/apps.json -->
+        </div>
+      </div>
+    </section>
+
+    <!-- App Showcase Section -->
+    <section id="apps" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-i18n="appsEyebrow">ಹೋಸ್ಟ್ ಮಾಡಲಾದ ಅಪ್ಲಿಕೇಶನ್‌ಗಳು</p>
+            <h2 class="section-title" data-i18n="appsTitle">ಆ್ಯಪ್ ಪರಿಚಯ</h2>
+          </div>
+          <p class="section-note" data-i18n="appsNote">ಪೂರ್ಣ ವಿವರ, ಪ್ರಮುಖ ವೈಶಿಷ್ಟ್ಯಗಳು ಮತ್ತು ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಗ್ಯಾಲರಿಗಾಗಿ ಯಾವುದೇ ಆ್ಯಪ್ ಕಾರ್ಡ್ ಕ್ಲಿಕ್ ಮಾಡಿ.</p>
+        </div>
+
+        <!-- Search & Filter Bar -->
+        <div class="controls-bar">
+          <div class="search-wrap">
+            <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="M20 20l-3.5-3.5" stroke-linecap="round"></path>
+            </svg>
+            <input id="searchInput" type="search" placeholder="ಆ್ಯಪ್ ಹೆಸರು, ಕನ್ನಡ ಶೀರ್ಷಿಕೆ ಅಥವಾ ವೈಶಿಷ್ಟ್ಯದಿಂದ ಹುಡುಕಿ…" aria-label="Search apps" />
+          </div>
+          <div id="categoryFilters" class="filter-pills" role="tablist" aria-label="Filter apps by category">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+
+        <!-- Apps Grid -->
+        <div id="appsGrid" class="apps-grid" aria-live="polite">
+          <!-- Populated dynamically -->
+        </div>
+
+        <div id="emptyState" class="empty-state" hidden>
+          <p data-i18n="emptyMessage">ನಿಮ್ಮ ಹುಡುಕಾಟ ಅಥವಾ ಫಿಲ್ಟರ್‌ಗೆ ಹೊಂದುವ ಆ್ಯಪ್‌ಗಳು ಕಂಡುಬಂದಿಲ್ಲ.</p>
+          <button id="resetFiltersBtn" class="btn btn-secondary" type="button" data-i18n="resetFilters">ಫಿಲ್ಟರ್ ಮರುಹೊಂದಿಸಿ</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screenshot Gallery Section -->
+    <section id="gallery" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-i18n="galleryEyebrow">ದೃಶ್ಯ ಪರಿಚಯ</p>
+            <h2 class="section-title" data-i18n="galleryTitle">ಸ್ಕ್ರೀನ್‌ಶಾಟ್‌ಗಳು ಮತ್ತು ಗ್ಯಾಲರಿ</h2>
+          </div>
+          <div id="galleryFilters" class="filter-pills" role="tablist" aria-label="Filter gallery by app">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+
+        <div id="galleryGrid" class="gallery-grid" aria-live="polite">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Architecture & Philosophy Section -->
+    <section id="architecture" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-i18n="archEyebrow">ದೀರ್ಘಕಾಲಿಕ ವಿನ್ಯಾಸ</p>
+            <h2 class="section-title" data-i18n="archTitle">ಸಿರಿಟೆಕ್ ತಂತ್ರಜ್ಞಾನ</h2>
+          </div>
+          <p class="section-note" data-i18n="archNote">ಪ್ರತಿ ಸಬ್‌ಡೊಮೇನ್‌ನಲ್ಲೂ ಗೌಪ್ಯತೆಗೆ ಆದ್ಯತೆ ನೀಡುವ ಒಂದೇ ಸ್ಥಿರ ವಿನ್ಯಾಸ.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-icon">🔒</div>
+            <h3 data-i18n="pillar1Title">ಸ್ವಂತ-ಹೋಸ್ಟ್ ಮತ್ತು ಗೌಪ್ಯತೆ</h3>
+            <p data-i18n="pillar1Body">ನಿಮ್ಮ ಎಲ್ಲಾ ಡೇಟಾ ಮನೆಯ ಕಂಪ್ಯೂಟರ್‌ನ SQLite ಡೇಟಾಬೇಸ್‌ನಲ್ಲಿ ಸುರಕ್ಷಿತವಾಗಿರುತ್ತದೆ — OCI Caddy HTTPS, ರಿವರ್ಸ್ SSH ಮತ್ತು age-ಎನ್‌ಕ್ರಿಪ್ಟ್ ಬ್ಯಾಕಪ್ ಸಹಿತ.</p>
+          </article>
+          <article class="pillar-card">
+            <div class="pillar-icon">⚡</div>
+            <h3 data-i18n="pillar2Title">ವೇಗವಾದ, ಹಗುರ ಇಂಟರ್‌ಫೇಸ್</h3>
+            <p data-i18n="pillar2Body">Vanilla ES Modules ಆಧಾರಿತ ವೇಗದ ವೆಬ್ ಇಂಟರ್‌ಫೇಸ್ ಜೊತೆಗೆ, ಅಗತ್ಯವಿರುವೆಡೆ Kotlin ಮತ್ತು Jetpack Compose ಆಂಡ್ರಾಯ್ಡ್ ಆ್ಯಪ್‌ಗಳು.</p>
+          </article>
+          <article class="pillar-card">
+            <div class="pillar-icon">🧩</div>
+            <h3 data-i18n="pillar3Title">ಹೊಸ ಆ್ಯಪ್ ಸೇರಿಸಲು ಸುಲಭ</h3>
+            <p data-i18n="pillar3Body">ಈ ಪುಟವು ನೇರವಾಗಿ data/apps.json ನಿಂದ ಮಾಹಿತಿ ಪಡೆಯುತ್ತದೆ. ಹೊಸ *.siritech.cc ಆ್ಯಪ್ ಸೇರಿಸಲು ಒಂದೇ ನಮೂದು ಮತ್ತು ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಫೋಲ್ಡರ್ ಸಾಕು.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/brand/siritech-logo.svg" alt="" width="24" height="24" />
+        <span><strong>ಸಿರಿಟೆಕ್</strong> · SiriTech · siritech.cc</span>
+      </div>
+      <p class="footer-meta" data-i18n="footerMeta">ವೈಯಕ್ತಿಕ ಸ್ವಂತ-ಹೋಸ್ಟ್ ತಂತ್ರಾಂಶ ಸಂಗ್ರಹ · ಕರ್ನಾಟಕದಲ್ಲಿ ರೂಪಿಸಲಾಗಿದೆ</p>
+    </div>
+  </footer>
+
+  <!-- App Detail Modal -->
+  <div id="appModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-dialog">
+      <button id="closeModalBtn" class="modal-close" type="button" aria-label="Close app details">&times;</button>
+      <div id="modalBody" class="modal-body">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Fullscreen Screenshot Lightbox -->
+  <div id="lightbox" class="lightbox-backdrop" role="dialog" aria-modal="true" aria-label="Screenshot viewer" hidden>
+    <button id="lightboxClose" class="lightbox-close" type="button" aria-label="Close lightbox">&times;</button>
+    <button id="lightboxPrev" class="lightbox-nav lightbox-prev" type="button" aria-label="Previous screenshot">&#8249;</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption class="lightbox-caption">
+        <div class="lightbox-caption-meta">
+          <span id="lightboxAppBadge" class="badge"></span>
+          <span id="lightboxCounter" class="lightbox-counter"></span>
+        </div>
+        <h3 id="lightboxTitle"></h3>
+        <p id="lightboxDesc"></p>
+      </figcaption>
+    </figure>
+    <button id="lightboxNext" class="lightbox-nav lightbox-next" type="button" aria-label="Next screenshot">&#8250;</button>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

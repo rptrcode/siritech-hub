@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <linearGradient id="va-bg" x1="0" y1="0" x2="1200" y2="750" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0a1624"/>
+      <stop offset="100%" stop-color="#11223a"/>
+    </linearGradient>
+    <linearGradient id="va-accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#va-bg)"/>
+  <text x="56" y="76" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="1.4">VAANI · SMART HOME &amp; KIDS SCIENCE NEWS</text>
+  <text x="56" y="116" fill="#ffffff" font-family="system-ui, sans-serif" font-size="32" font-weight="700">Alexa Presets, Science Briefings &amp; IST Alarms</text>
+
+  <!-- Left: Kids Science News -->
+  <rect x="56" y="150" width="530" height="546" rx="22" fill="#13283f" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="86" y="196" fill="#ffffff" font-family="system-ui, sans-serif" font-size="21" font-weight="700">Kids Science News Scheduler</text>
+  <rect x="86" y="218" width="470" height="106" rx="16" fill="#183554" stroke="#06b6d4" stroke-opacity="0.4"/>
+  <text x="108" y="252" fill="#6ee7b7" font-family="system-ui, sans-serif" font-size="13" font-weight="700">● ACTIVE · EVERY :15 &amp; :45 (QUIET HOURS 21:30–07:00 IST)</text>
+  <text x="108" y="284" fill="#ffffff" font-family="system-ui, sans-serif" font-size="17" font-weight="600">NASA Space, Nature &amp; Science RSS Feeds</text>
+  <text x="108" y="308" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13">Rotating intro/outro pools · Chime alerts · Dry-run preview</text>
+
+  <rect x="86" y="346" width="470" height="156" rx="16" fill="#16304c"/>
+  <text x="108" y="382" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="13" font-weight="700">NEXT CACHED STORY</text>
+  <text x="108" y="416" fill="#ffffff" font-family="system-ui, sans-serif" font-size="18" font-weight="700">How Deep-Sea Bioluminescent Creatures</text>
+  <text x="108" y="442" fill="#ffffff" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Create Their Own Light Underwater</text>
+  <text x="108" y="476" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13">TTS-cleaned · Spoken directly on Echo Dot via Home Assistant</text>
+
+  <rect x="86" y="524" width="224" height="48" rx="12" fill="url(#va-accent)"/>
+  <text x="148" y="554" fill="#ffffff" font-family="system-ui, sans-serif" font-size="15" font-weight="700">▶ Play Now</text>
+  <rect x="332" y="524" width="224" height="48" rx="12" fill="#ffffff" fill-opacity="0.08"/>
+  <text x="386" y="554" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="15" font-weight="600">🔊 Custom TTS</text>
+
+  <!-- Right: Alexa Control & Alarms -->
+  <rect x="614" y="150" width="530" height="546" rx="22" fill="#13283f" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="644" y="196" fill="#ffffff" font-family="system-ui, sans-serif" font-size="21" font-weight="700">Alexa Smart-Home Presets</text>
+
+  <g font-family="system-ui, sans-serif">
+    <rect x="644" y="220" width="224" height="94" rx="16" fill="#183554" stroke="#38bdf8" stroke-opacity="0.4"/>
+    <text x="668" y="258" fill="#ffffff" font-size="17" font-weight="700">💡 Hall Light 1</text>
+    <text x="668" y="286" fill="#34d399" font-size="13" font-weight="600">One-Click ON / OFF</text>
+
+    <rect x="890" y="220" width="224" height="94" rx="16" fill="#183554" stroke="#ffffff" stroke-opacity="0.1"/>
+    <text x="914" y="258" fill="#ffffff" font-size="17" font-weight="700">💡 Hall Light 2</text>
+    <text x="914" y="286" fill="#94a3b8" font-size="13">Custom HA Preset</text>
+  </g>
+
+  <text x="644" y="366" fill="#ffffff" font-family="system-ui, sans-serif" font-size="20" font-weight="700">Scheduled IST Alarms &amp; Reminders</text>
+  <rect x="644" y="390" width="470" height="90" rx="16" fill="#16304c"/>
+  <text x="668" y="424" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="14" font-weight="700">07:30 IST · WEEKDAYS</text>
+  <text x="668" y="454" fill="#ffffff" font-family="system-ui, sans-serif" font-size="16" font-weight="600">School Bus Ready + Weather Forecast</text>
+
+  <rect x="644" y="498" width="470" height="90" rx="16" fill="#16304c"/>
+  <text x="668" y="532" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="14" font-weight="700">19:00 IST · DAILY</text>
+  <text x="668" y="562" fill="#ffffff" font-family="system-ui, sans-serif" font-size="16" font-weight="600">Evening Chime + Native Alexa Reminder Sync</text>
+</svg>

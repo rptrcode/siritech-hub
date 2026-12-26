@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <linearGradient id="ts-bg" x1="0" y1="0" x2="1200" y2="750" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14111a"/>
+      <stop offset="100%" stop-color="#1e1726"/>
+    </linearGradient>
+    <linearGradient id="ts-warm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#ts-bg)"/>
+  <text x="56" y="78" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="1.4">AKASHVANI KARNATAKA NETWORK</text>
+  <text x="56" y="118" fill="#ffffff" font-family="system-ui, sans-serif" font-size="32" font-weight="700">Stations, Topics &amp; Daily Transcripts</text>
+
+  <!-- Topic filter pills -->
+  <rect x="56" y="144" width="96" height="36" rx="18" fill="#f59e0b"/>
+  <text x="84" y="167" fill="#18121e" font-family="system-ui, sans-serif" font-size="14" font-weight="700">All</text>
+  <rect x="164" y="144" width="110" height="36" rx="18" fill="#ffffff" fill-opacity="0.08"/>
+  <text x="192" y="167" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="14">Music</text>
+  <rect x="286" y="144" width="110" height="36" rx="18" fill="#ffffff" fill-opacity="0.08"/>
+  <text x="316" y="167" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="14">Bhakti</text>
+  <rect x="408" y="144" width="124" height="36" rx="18" fill="#ffffff" fill-opacity="0.08"/>
+  <text x="434" y="167" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="14">Literature</text>
+  <rect x="544" y="144" width="110" height="36" rx="18" fill="#ffffff" fill-opacity="0.08"/>
+  <text x="572" y="167" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="14">Health</text>
+  <rect x="666" y="144" width="116" height="36" rx="18" fill="#ffffff" fill-opacity="0.08"/>
+  <text x="692" y="167" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="14">Culture</text>
+
+  <!-- Station Grid (2 rows x 3 cols) -->
+  <g font-family="system-ui, sans-serif">
+    <rect x="56" y="212" width="346" height="196" rx="20" fill="#251d2f" stroke="#f59e0b" stroke-opacity="0.35"/>
+    <circle cx="104" cy="264" r="24" fill="url(#ts-warm)"/>
+    <text x="144" y="260" fill="#ffffff" font-size="21" font-weight="700">Bengaluru</text>
+    <text x="144" y="284" fill="#fbbf24" font-size="13">AM 612 kHz · Primary Channel</text>
+    <text x="80" y="336" fill="#cbd5e1" font-size="15">Daily bulletin transcription &amp; full</text>
+    <text x="80" y="360" fill="#cbd5e1" font-size="15">searchable program archive.</text>
+
+    <rect x="427" y="212" width="346" height="196" rx="20" fill="#251d2f" stroke="#ffffff" stroke-opacity="0.08"/>
+    <circle cx="475" cy="264" r="24" fill="#10b981"/>
+    <text x="515" y="260" fill="#ffffff" font-size="21" font-weight="700">Mysuru</text>
+    <text x="515" y="284" fill="#6ee7b7" font-size="13">Akashvani Heritage Station</text>
+    <text x="451" y="336" fill="#cbd5e1" font-size="15">Classical Carnatic recitals, royal</text>
+    <text x="451" y="360" fill="#cbd5e1" font-size="15">heritage talks &amp; evening plays.</text>
+
+    <rect x="798" y="212" width="346" height="196" rx="20" fill="#251d2f" stroke="#ffffff" stroke-opacity="0.08"/>
+    <circle cx="846" cy="264" r="24" fill="#38bdf8"/>
+    <text x="886" y="260" fill="#ffffff" font-size="21" font-weight="700">Mangaluru</text>
+    <text x="886" y="284" fill="#7dd3fc" font-size="13">Coastal Karnataka &amp; Tulu/Kannada</text>
+    <text x="822" y="336" fill="#cbd5e1" font-size="15">Yakshagana excerpts, coastal news</text>
+    <text x="822" y="360" fill="#cbd5e1" font-size="15">and Konkani/Tulu cultural shows.</text>
+
+    <rect x="56" y="434" width="346" height="196" rx="20" fill="#251d2f" stroke="#ffffff" stroke-opacity="0.08"/>
+    <circle cx="104" cy="486" r="24" fill="#a855f7"/>
+    <text x="144" y="482" fill="#ffffff" font-size="21" font-weight="700">Dharwad</text>
+    <text x="144" y="506" fill="#d8b4fe" font-size="13">Hindustani &amp; North Karnataka</text>
+    <text x="80" y="558" fill="#cbd5e1" font-size="15">Hindustani vocal concerts, vachana</text>
+    <text x="80" y="582" fill="#cbd5e1" font-size="15">sahitya &amp; regional debates.</text>
+
+    <rect x="427" y="434" width="346" height="196" rx="20" fill="#251d2f" stroke="#ffffff" stroke-opacity="0.08"/>
+    <circle cx="475" cy="486" r="24" fill="#f43f5e"/>
+    <text x="515" y="482" fill="#ffffff" font-size="21" font-weight="700">Amrutavarshini</text>
+    <text x="515" y="506" fill="#fda4af" font-size="13">FM 100.1 · Pure Classical</text>
+    <text x="451" y="558" fill="#cbd5e1" font-size="15">Dedicated round-the-clock Indian</text>
+    <text x="451" y="582" fill="#cbd5e1" font-size="15">classical music stream.</text>
+
+    <rect x="798" y="434" width="346" height="196" rx="20" fill="#251d2f" stroke="#ffffff" stroke-opacity="0.08"/>
+    <circle cx="846" cy="486" r="24" fill="#f59e0b"/>
+    <text x="886" y="482" fill="#ffffff" font-size="21" font-weight="700">Hassan · Bhadravati</text>
+    <text x="886" y="506" fill="#fde68a" font-size="13">+ Kalaburagi, Raichur, Hospet</text>
+    <text x="822" y="558" fill="#cbd5e1" font-size="15">Unified schedule discovery across</text>
+    <text x="822" y="582" fill="#cbd5e1" font-size="15">all regional AIR stations.</text>
+  </g>
+
+  <!-- Footer bar -->
+  <rect x="56" y="658" width="1088" height="54" rx="14" fill="#251d2f" stroke="#ffffff" stroke-opacity="0.06"/>
+  <text x="82" y="691" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14">Automated Whisper + Gemma-2 overnight schedule extraction · FastAPI + SQLite + Vanilla ES Modules PWA</text>
+</svg>

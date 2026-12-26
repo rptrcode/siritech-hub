@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <linearGradient id="v-bg" x1="0" y1="0" x2="1200" y2="750" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0a1624"/>
+      <stop offset="100%" stop-color="#102338"/>
+    </linearGradient>
+    <linearGradient id="v-accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#v-bg)"/>
+
+  <!-- Top Bar -->
+  <rect x="44" y="34" width="1112" height="62" rx="16" fill="#142b44" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="74" y="72" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="700">ವಾಣಿ · Vaani</text>
+  <rect x="242" y="49" width="174" height="32" rx="16" fill="#10b981" fill-opacity="0.18" stroke="#10b981" stroke-opacity="0.5"/>
+  <circle cx="262" cy="65" r="5" fill="#10b981"/>
+  <text x="276" y="70" fill="#6ee7b7" font-family="system-ui, sans-serif" font-size="13" font-weight="700">RUNNING · 14d 6h</text>
+  <text x="530" y="70" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="14" font-weight="700">YouTube &amp; Playlists</text>
+  <text x="695" y="70" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14">Kids Science News</text>
+  <text x="850" y="70" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14">Local Audio</text>
+  <text x="960" y="70" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14">Alexa Control</text>
+
+  <!-- Main Queue + Now Playing -->
+  <rect x="44" y="120" width="690" height="584" rx="22" fill="#13283f" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="74" y="166" fill="#ffffff" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Playback Queue · Echo Dot Bluetooth A2DP</text>
+
+  <rect x="74" y="190" width="630" height="50" rx="12" fill="#0d1e30" stroke="#38bdf8" stroke-opacity="0.35"/>
+  <text x="94" y="220" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14">Paste YouTube video or playlist URL…</text>
+  <rect x="574" y="198" width="120" height="34" rx="9" fill="url(#v-accent)"/>
+  <text x="598" y="220" fill="#ffffff" font-family="system-ui, sans-serif" font-size="13" font-weight="700">+ Enqueue</text>
+
+  <!-- Queue Items -->
+  <g font-family="system-ui, sans-serif">
+    <rect x="74" y="262" width="630" height="86" rx="16" fill="#1a3756" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <circle cx="114" cy="305" r="20" fill="url(#v-accent)"/>
+    <polygon points="108,296 108,314 124,305" fill="#ffffff"/>
+    <text x="150" y="299" fill="#ffffff" font-size="16" font-weight="700">Morning Carnatic Flute &amp; Veena Instrumental</text>
+    <text x="150" y="324" fill="#7dd3fc" font-size="13">Playing via PipeWire A2DP · Cached MP3 · 04:18 / 12:40</text>
+
+    <rect x="74" y="364" width="630" height="74" rx="14" fill="#16304c"/>
+    <text x="100" y="397" fill="#e2e8f0" font-size="16" font-weight="600">2. Kannada Bhavageethe Classics Collection</text>
+    <text x="100" y="421" fill="#94a3b8" font-size="13">Cached · Saved Playlist "Family Evening"</text>
+
+    <rect x="74" y="452" width="630" height="74" rx="14" fill="#16304c"/>
+    <text x="100" y="485" fill="#e2e8f0" font-size="16" font-weight="600">3. Bedtime Nature Rain &amp; Flute</text>
+    <text x="100" y="509" fill="#94a3b8" font-size="13">Local Audio Library · Auto-Pause on Announcements</text>
+  </g>
+
+  <!-- Detachable Floating Player Bar -->
+  <rect x="74" y="592" width="630" height="84" rx="18" fill="#0d1e30" stroke="#06b6d4" stroke-opacity="0.5"/>
+  <text x="102" y="626" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="12" font-weight="700">DETACHABLE FLOATING PLAYER</text>
+  <text x="102" y="652" fill="#ffffff" font-family="system-ui, sans-serif" font-size="16" font-weight="600">⏮  ⏸ Pause (SIGSTOP)  ⏭  🔁 Repeat  🔀 Shuffle</text>
+
+  <!-- Right Panel: Bluetooth & Cache -->
+  <rect x="760" y="120" width="396" height="584" rx="22" fill="#13283f" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="790" y="166" fill="#ffffff" font-family="system-ui, sans-serif" font-size="20" font-weight="700">Bluetooth &amp; Audio Sink</text>
+  <rect x="790" y="190" width="336" height="120" rx="16" fill="#183554" stroke="#38bdf8" stroke-opacity="0.35"/>
+  <text x="812" y="224" fill="#34d399" font-family="system-ui, sans-serif" font-size="13" font-weight="700">● CONNECTED · A2DP</text>
+  <text x="812" y="254" fill="#ffffff" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Echo Dot — Living Room</text>
+  <text x="812" y="282" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13">Volume 75% · Auto-restore default sink</text>
+
+  <text x="790" y="356" fill="#ffffff" font-family="system-ui, sans-serif" font-size="20" font-weight="700">Saved Playlists &amp; Cache</text>
+  <rect x="790" y="378" width="336" height="90" rx="16" fill="#16304c"/>
+  <text x="812" y="412" fill="#ffffff" font-family="system-ui, sans-serif" font-size="16" font-weight="600">SQLite Playlist Library</text>
+  <text x="812" y="438" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13">Uploader-grouped MP3 cache &amp; pruning</text>
+
+  <rect x="790" y="486" width="336" height="90" rx="16" fill="#16304c"/>
+  <text x="812" y="520" fill="#ffffff" font-family="system-ui, sans-serif" font-size="16" font-weight="600">systemd --user Daemon</text>
+  <text x="812" y="546" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13">Auto-start on boot · Zero-build WebUI</text>
+</svg>

@@ -1,0 +1,343 @@
+{
+  "site": {
+    "name": {
+      "kn": "ಸಿರಿಟೆಕ್",
+      "en": "SiriTech"
+    },
+    "domain": "siritech.cc",
+    "tagline": {
+      "kn": "ದೈನಂದಿನ ಬದುಕಿಗಾಗಿ ರೂಪಿಸಿದ ಸ್ವಂತ-ಹೋಸ್ಟ್ ವೈಯಕ್ತಿಕ ಮತ್ತು ಕುಟುಂಬ ಆ್ಯಪ್‌ಗಳು.",
+      "en": "Self-hosted personal & family web apps crafted for everyday life."
+    },
+    "description": {
+      "kn": "ಆಕಾಶವಾಣಿ ರೇಡಿಯೋ, ವೈಯಕ್ತಿಕ ದಿನಚರಿ, ಭಾರತೀಯ ಹಣಕಾಸು ನಿರ್ವಹಣೆ ಮತ್ತು ಸ್ಮಾರ್ಟ್ ಹೋಮ್ ಆಡಿಯೋಗಾಗಿ ರೂಪಿಸಿದ ಖಾಸಗಿ, ವೇಗವಾದ ಕನ್ನಡ-ಮೂಲದ ಆ್ಯಪ್ ಸಂಗ್ರಹ — FastAPI, SQLite ಹಾಗೂ ವೆಬ್/ಆಂಡ್ರಾಯ್ಡ್ ತಂತ್ರಜ್ಞಾನದಲ್ಲಿ ನಿರ್ಮಿಸಲಾಗಿದೆ.",
+      "en": "A private, zero-bloat suite of Kannada-rooted applications for radio & audio, personal journaling, Indian personal finance, and smart-home automation — all running on FastAPI, SQLite, and native web/Android clients."
+    }
+  },
+  "apps": [
+    {
+      "id": "taranga",
+      "name": "Taranga",
+      "kannadaName": "ತರಂಗ",
+      "domain": "taranga.siritech.cc",
+      "url": "https://taranga.siritech.cc",
+      "categoryId": "media",
+      "category": {
+        "kn": "ಮಾಧ್ಯಮ ಮತ್ತು ಆಡಿಯೋ",
+        "en": "Media & Audio"
+      },
+      "status": {
+        "kn": "ಚಾಲನೆಯಲ್ಲಿದೆ",
+        "en": "Live"
+      },
+      "accent": "#f59e0b",
+      "tagline": {
+        "kn": "ಆಕಾಶವಾಣಿ ಕನ್ನಡ ರೇಡಿಯೋ ಕಾರ್ಯಕ್ರಮ ಪಟ್ಟಿ, ನೇರ ಪ್ರಸಾರ ಮತ್ತು ಸಂಗ್ರಹ",
+        "en": "Akashvani Kannada radio schedule, live streaming & searchable archive"
+      },
+      "summary": {
+        "kn": "ಆಕಾಶವಾಣಿ ಕರ್ನಾಟಕದ ನಿಲ್ದಾಣಗಳ ದೈನಂದಿನ ಕಾರ್ಯಕ್ರಮ ಪಟ್ಟಿ, ನೇರ ರೇಡಿಯೋ ಪ್ರಸಾರ, ಹಳೆಯ ಕಾರ್ಯಕ್ರಮಗಳ ಆಲಿಸುವಿಕೆ ಮತ್ತು ಕ್ಯಾಲೆಂಡರ್ ಜ್ಞಾಪನೆಗಳಿಗಾಗಿ ರೂಪಿಸಿದ PWA ಆ್ಯಪ್.",
+        "en": "A carousel-first PWA for browsing Akashvani Karnataka radio schedules, streaming live stations, playing archived programs, and subscribing to calendar reminders."
+      },
+      "description": {
+        "kn": "ತರಂಗವು ಆಕಾಶವಾಣಿ ಕರ್ನಾಟಕದ ಎಲ್ಲಾ ನಿಲ್ದಾಣಗಳನ್ನು ಒಂದೇ ಸುಂದರ ಕನ್ನಡ/ಇಂಗ್ಲಿಷ್ ಇಂಟರ್‌ಫೇಸ್‌ನಲ್ಲಿ ಒಟ್ಟುಗೂಡಿಸುತ್ತದೆ. ರಾತ್ರಿ ಸ್ವಯಂಚಾಲಿತ AI ಪ್ರತಿಲೇಖನದ ಮೂಲಕ ದೈನಂದಿನ ಕಾರ್ಯಕ್ರಮ ಪಟ್ಟಿ ಸಿದ್ಧವಾಗುತ್ತದೆ; ಜೊತೆಗೆ ಇನ್‌ಲೈನ್ ಆಡಿಯೋ ಪ್ಲೇಯರ್, ಆಂಡ್ರಾಯ್ಡ್ ಹಿನ್ನೆಲೆ ಪ್ಲೇಬ್ಯಾಕ್ ಮತ್ತು RFC 5545 .ics / webcal:// ಜ್ಞಾಪನೆಗಳಿವೆ.",
+        "en": "Taranga brings All India Radio Karnataka stations together in one clean Kannada/English interface. Overnight AI transcription pipelines extract daily program schedules across stations, paired with an inline card audio player, background Android playback, and RFC 5545 .ics / webcal:// reminders."
+      },
+      "platforms": {
+        "kn": ["ವೆಬ್ PWA", "ಆಂಡ್ರಾಯ್ಡ್ ಆಡಿಯೋ"],
+        "en": ["Web PWA", "Android Audio"]
+      },
+      "stack": ["FastAPI", "SQLite", "Vanilla ES Modules", "Whisper + Gemma-2"],
+      "highlights": {
+        "kn": [
+          "ಆಕಾಶವಾಣಿ ಕನ್ನಡ ರೇಡಿಯೋ ನೇರ ಪ್ರಸಾರ ಮತ್ತು ಇನ್‌ಲೈನ್ ಕಾರ್ಡ್ ಪ್ಲೇಯರ್",
+          "ಕನ್ನಡ ಮತ್ತು ಇಂಗ್ಲಿಷ್ ಎರಡೂ ಭಾಷೆಗಳಲ್ಲಿ ಕ್ಯಾರೌಸೆಲ್ ಕಾರ್ಯಕ್ರಮ ಪಟ್ಟಿ",
+          "ಒಂದೇ ಕ್ಲಿಕ್‌ನಲ್ಲಿ .ics ಮತ್ತು webcal:// ಕಾರ್ಯಕ್ರಮ ಜ್ಞಾಪನೆಗಳು",
+          "ಸ್ವಯಂಚಾಲಿತ ದೈನಂದಿನ ಕಾರ್ಯಕ್ರಮ ಪ್ರತಿಲೇಖನ ಮತ್ತು ವಿಷಯವಾರು ಹುಡುಕಾಟ"
+        ],
+        "en": [
+          "Live Akashvani Kannada radio streaming & inline card player",
+          "Bilingual Kannada / English carousel-first schedule interface",
+          "One-click RFC 5545 .ics & webcal:// program reminders",
+          "Automated overnight schedule transcription & topic archive"
+        ]
+      },
+      "icon": "assets/apps/taranga/icon.png",
+      "screenshots": [
+        {
+          "src": "assets/apps/taranga/screen-schedule.svg",
+          "title": {
+            "kn": "ನೇರ ಪ್ರಸಾರ ಮತ್ತು ಇಂದಿನ ಕಾರ್ಯಕ್ರಮ ಪಟ್ಟಿ",
+            "en": "Live Stream & Today's Schedule Carousel"
+          },
+          "caption": {
+            "kn": "ಇನ್‌ಲೈನ್ ಆಡಿಯೋ ನಿಯಂತ್ರಣ, ಕನ್ನಡ/ಇಂಗ್ಲಿಷ್ ಬದಲಾವಣೆ ಮತ್ತು .ics ಕ್ಯಾಲೆಂಡರ್ ಜ್ಞಾಪನೆಗಳೊಂದಿಗೆ ನೇರ ಪ್ರಸಾರದ ಮುಖ್ಯ ಕಾರ್ಡ್.",
+            "en": "Now-playing hero card with inline audio controls, bilingual Kannada/English toggle, and .ics calendar reminders."
+          },
+          "device": {
+            "kn": "ವೆಬ್ PWA",
+            "en": "Web PWA"
+          }
+        },
+        {
+          "src": "assets/apps/taranga/screen-stations.svg",
+          "title": {
+            "kn": "ಕರ್ನಾಟಕ ನಿಲ್ದಾಣಗಳು ಮತ್ತು ವಿಷಯ ಸಂಗ್ರಹ",
+            "en": "Karnataka Stations & Topic Archive"
+          },
+          "caption": {
+            "kn": "ಬೆಂಗಳೂರು, ಮೈಸೂರು, ಮಂಗಳೂರು, ಧಾರವಾಡ, ಅಮೃತವರ್ಷಿಣಿ ಹಾಗೂ ಪ್ರಾದೇಶಿಕ ನಿಲ್ದಾಣಗಳ ಕಾರ್ಯಕ್ರಮಗಳನ್ನು ವಿಷಯವಾರು ಹುಡುಕಿ.",
+            "en": "Browse Bengaluru, Mysuru, Mangaluru, Dharwad, Amrutavarshini, and regional stations filtered by topic."
+          },
+          "device": {
+            "kn": "ವೆಬ್ PWA",
+            "en": "Web PWA"
+          }
+        }
+      ]
+    },
+    {
+      "id": "smruthi",
+      "name": "Smruthi",
+      "kannadaName": "ಸ್ಮೃತಿ",
+      "domain": "smruthi.siritech.cc",
+      "url": "https://smruthi.siritech.cc",
+      "categoryId": "productivity",
+      "category": {
+        "kn": "ವೈಯಕ್ತಿಕ ಮತ್ತು ಉತ್ಪಾದಕತೆ",
+        "en": "Personal & Productivity"
+      },
+      "status": {
+        "kn": "ಅಭಿವೃದ್ಧಿಯಲ್ಲಿ",
+        "en": "Active Dev"
+      },
+      "accent": "#818cf8",
+      "tagline": {
+        "kn": "ವೈಯಕ್ತಿಕ ದಿನಚರಿ, ದೈನಂದಿನ ಅಭ್ಯಾಸಗಳು, ಕಾರ್ಯಗಳು ಮತ್ತು ಧ್ವನಿ/ಫೋಟೋ ನೆನಪುಗಳು",
+        "en": "Personal journal, daily habits, tasks & voice/photo memories"
+      },
+      "summary": {
+        "kn": "ಖಾಸಗಿ ವೈಯಕ್ತಿಕ ದಿನಚರಿ, ಒಂದೇ ಟ್ಯಾಪ್ ಅಭ್ಯಾಸ ಟ್ರ್ಯಾಕರ್, ಕಾರ್ಯ ನಿರ್ವಹಣೆ ಹಾಗೂ ಸ್ಥಳೀಯ ಧ್ವನಿ ಪ್ರತಿಲೇಖನ ಮತ್ತು ಫೋಟೋ ನೆನಪುಗಳ ಆ್ಯಪ್.",
+        "en": "A private single-user journal, one-tap habit streak tracker, and project task organizer with local voice transcription and photo memories."
+      },
+      "description": {
+        "kn": "ಸ್ಮೃತಿಯು ವೆಬ್ ಮತ್ತು Kotlin Jetpack Compose ಆಂಡ್ರಾಯ್ಡ್ ಆ್ಯಪ್‌ಗಳನ್ನು ಸ್ವಂತ-ಹೋಸ್ಟ್ FastAPI + SQLite ಸರ್ವರ್‌ನೊಂದಿಗೆ ಜೋಡಿಸುತ್ತದೆ. ದೈನಂದಿನ ಬರಹ, ಸ್ಥಳೀಯವಾಗಿ ಪಠ್ಯವಾಗುವ ಧ್ವನಿ ಟಿಪ್ಪಣಿಗಳು, ಫೋಟೋ ನೆನಪುಗಳು, ಅಭ್ಯಾಸ ಸ್ಟ್ರೀಕ್‌ಗಳು ಮತ್ತು ಕಾರ್ಯಗಳನ್ನು age-ಎನ್‌ಕ್ರಿಪ್ಟ್ ಗೂಗಲ್ ಡ್ರೈವ್ ಬ್ಯಾಕಪ್‌ನೊಂದಿಗೆ ಸುರಕ್ಷಿತವಾಗಿ ಸಂಗ್ರಹಿಸಿ.",
+        "en": "Smruthi pairs a responsive desktop web client with a native Kotlin & Jetpack Compose Android app backed by a self-hosted FastAPI + SQLite server. Capture daily reflections, voice notes transcribed locally, photo attachments, habit check-ins, and structured tasks—protected by age-encrypted Google Drive backups."
+      },
+      "platforms": {
+        "kn": ["ಡೆಸ್ಕ್‌ಟಾಪ್ ವೆಬ್", "ಆಂಡ್ರಾಯ್ಡ್"],
+        "en": ["Desktop Web", "Android"]
+      },
+      "stack": ["FastAPI", "SQLite", "Kotlin Compose", "Vanilla ES Modules"],
+      "highlights": {
+        "kn": [
+          "ಮನಸ್ಥಿತಿ ಟ್ಯಾಗ್‌ಗಳು ಮತ್ತು ಫೋಟೋ ನೆನಪುಗಳೊಂದಿಗೆ ದೈನಂದಿನ ದಿನಚರಿ",
+          "ಸ್ಥಳೀಯ ಹಿನ್ನೆಲೆ ಪ್ರತಿಲೇಖನದೊಂದಿಗೆ ಮೈಕ್ರೋಫೋನ್ ಧ್ವನಿ ಟಿಪ್ಪಣಿಗಳು",
+          "ಒಂದೇ ಟ್ಯಾಪ್ ದೈನಂದಿನ ಅಭ್ಯಾಸ ಚೆಕ್-ಇನ್ ಮತ್ತು ಸ್ಟ್ರೀಕ್ ಟ್ರ್ಯಾಕಿಂಗ್",
+          "ಪ್ರಾಜೆಕ್ಟ್‌ಗಳು, ಉಪಕಾರ್ಯಗಳು, ಲೇಬಲ್‌ಗಳು ಮತ್ತು ಎನ್‌ಕ್ರಿಪ್ಟ್ ಡ್ರೈವ್ ಬ್ಯಾಕಪ್"
+        ],
+        "en": [
+          "Daily journaling with mood tags & attached photo timelines",
+          "Microphone voice notes with local background transcription",
+          "One-tap daily habit check-ins & streak tracking",
+          "Projects, tasks, subtasks, labels & age-encrypted Drive backups"
+        ]
+      },
+      "icon": "assets/apps/smruthi/icon.svg",
+      "screenshots": [
+        {
+          "src": "assets/apps/smruthi/screen-journal.svg",
+          "title": {
+            "kn": "ದೈನಂದಿನ ದಿನಚರಿ, ಧ್ವನಿ ಟಿಪ್ಪಣಿ ಮತ್ತು ಫೋಟೋ ನೆನಪುಗಳು",
+            "en": "Daily Journal, Voice Notes & Photo Memories"
+          },
+          "caption": {
+            "kn": "ಸ್ಥಳೀಯ ಧ್ವನಿ ಪ್ರತಿಲೇಖನ ಮತ್ತು ಖಾಸಗಿ ಫೋಟೋ ನೆನಪುಗಳೊಂದಿಗೆ ದೈನಂದಿನ ಚಿಂತನೆಗಳನ್ನು ದಾಖಲಿಸಿ.",
+            "en": "Write daily entries with local voice note transcription and private photo memory attachments."
+          },
+          "device": {
+            "kn": "ಡೆಸ್ಕ್‌ಟಾಪ್ ವೆಬ್",
+            "en": "Desktop Web"
+          }
+        },
+        {
+          "src": "assets/apps/smruthi/screen-habits.svg",
+          "title": {
+            "kn": "ದೈನಂದಿನ ಅಭ್ಯಾಸಗಳು ಮತ್ತು ವೈಯಕ್ತಿಕ ಕಾರ್ಯಗಳು",
+            "en": "Daily Habits & Personal Tasks"
+          },
+          "caption": {
+            "kn": "ಸ್ಟ್ರೀಕ್ ಎಣಿಕೆಯೊಂದಿಗೆ ಒಂದೇ ಟ್ಯಾಪ್ ಅಭ್ಯಾಸ ಚೆಕ್-ಇನ್ ಹಾಗೂ ಪ್ರಾಜೆಕ್ಟ್ ಮತ್ತು ಉಪಕಾರ್ಯಗಳ ನಿರ್ವಹಣೆ.",
+            "en": "One-tap habit check-ins with streak counters alongside projects, subtasks, and local notifications."
+          },
+          "device": {
+            "kn": "ವೆಬ್ ಮತ್ತು ಆಂಡ್ರಾಯ್ಡ್",
+            "en": "Desktop Web & Android"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nidhi",
+      "name": "Nidhi",
+      "kannadaName": "ನಿಧಿ",
+      "domain": "nidhi.siritech.cc",
+      "url": "https://nidhi.siritech.cc",
+      "categoryId": "finance",
+      "category": {
+        "kn": "ಹಣಕಾಸು",
+        "en": "Finance"
+      },
+      "status": {
+        "kn": "ಚಾಲನೆಯಲ್ಲಿದೆ",
+        "en": "Live"
+      },
+      "accent": "#10b981",
+      "tagline": {
+        "kn": "ಭಾರತಕ್ಕಾಗಿ ರೂಪಿಸಿದ ವೈಯಕ್ತಿಕ ಹಣಕಾಸು ಮತ್ತು ಸಂಪತ್ತು ನಿರ್ವಹಣೆ",
+        "en": "Personal finance & wealth manager crafted for India"
+      },
+      "summary": {
+        "kn": "ಭಾರತೀಯ ಬ್ಯಾಂಕ್ ಖಾತೆಗಳು, ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್‌ಗಳು, ಡಿಜಿಟಲ್ ವಾಲೆಟ್‌ಗಳು, ಮಾಸಿಕ ಮಿತಿ, ವಾಹನ ನವೀಕರಣ ಮತ್ತು ಬಿಲ್ ಜ್ಞಾಪನೆಗಳನ್ನು ₹ ನಲ್ಲಿ ನಿರ್ವಹಿಸಿ — SMS ಪಾರ್ಸರ್ ಸಹಿತ.",
+        "en": "Track Indian bank accounts, credit cards, digital wallets, monthly quotas, vehicle renewals, and utility bills in INR with an SMS receipt parser."
+      },
+      "description": {
+        "kn": "ನಿಧಿಯು ಭಾರತಕ್ಕಾಗಿ ವಿಶೇಷವಾಗಿ ರೂಪಿಸಿದ ಸ್ವಂತ-ಹೋಸ್ಟ್ ಹಣಕಾಸು ಆ್ಯಪ್. ಹಲವು ಬ್ಯಾಂಕ್ ಖಾತೆಗಳು, ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್ ಬಳಕೆ ಮತ್ತು ಬಿಲ್ ದಿನಾಂಕ, UPI/ವಾಲೆಟ್‌ಗಳು (Amazon Pay, Paytm, PhonePe, FASTag), ವಾಹನ ವಿಮೆ/PUC/ಸರ್ವಿಸ್ ಜ್ಞಾಪನೆ ಹಾಗೂ CSV/Excel ಆಮದು — ಬಯೋಮೆಟ್ರಿಕ್ ಭದ್ರತೆಯ ಆಂಡ್ರಾಯ್ಡ್ ಆ್ಯಪ್ ಮತ್ತು ಎನ್‌ಕ್ರಿಪ್ಟ್ ಬ್ಯಾಕಪ್ ಸಹಿತ.",
+        "en": "Nidhi is a private, self-hosted personal finance suite tailored for India. Manage multiple Indian banks, credit card utilization and bill due dates, UPI/wallets (Amazon Pay, Paytm, PhonePe, FASTag), vehicle service/insurance/PUC reminders, and bulk CSV/Excel imports—paired with a biometric-secured Android Compose app and encrypted Drive recovery."
+      },
+      "platforms": {
+        "kn": ["ಆಂಡ್ರಾಯ್ಡ್", "ಡೆಸ್ಕ್‌ಟಾಪ್ ವೆಬ್"],
+        "en": ["Android", "Desktop Web"]
+      },
+      "stack": ["FastAPI", "SQLite", "Kotlin Compose", "Encrypted rclone"],
+      "highlights": {
+        "kn": [
+          "ಬ್ಯಾಂಕ್, ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್, ನಗದು ಮತ್ತು ವಾಲೆಟ್‌ಗಳ ಸಂಪೂರ್ಣ ₹ ಸಂಪತ್ತು ವಿವರ",
+          "ಭಾರತೀಯ ಬ್ಯಾಂಕ್ / UPI / ಕಾರ್ಡ್ SMS ಸಂದೇಶಗಳ ಸ್ವಯಂ ಪಾರ್ಸರ್",
+          "ಬಿಲ್ ಪಾವತಿ ಜ್ಞಾಪನೆ, ಮಾಸಿಕ ಖರ್ಚು ಮಿತಿ ಮತ್ತು ಕಾರು/ಬೈಕ್ ನಿರ್ವಹಣೆ",
+          "CSV/Excel ಸ್ಟೇಟ್‌ಮೆಂಟ್ ಆಮದು ಮತ್ತು age-ಎನ್‌ಕ್ರಿಪ್ಟ್ ಡ್ರೈವ್ ಬ್ಯಾಕಪ್"
+        ],
+        "en": [
+          "INR (₹) wealth summary across banks, credit cards, cash & wallets",
+          "Copy-paste Indian bank / UPI / card SMS receipt parser",
+          "Bill payment reminders, monthly quotas & car/bike renewal tracking",
+          "CSV/Excel statement import & age-encrypted Google Drive backups"
+        ]
+      },
+      "icon": "assets/apps/nidhi/icon.svg",
+      "screenshots": [
+        {
+          "src": "assets/apps/nidhi/screen-dashboard.webp",
+          "title": {
+            "kn": "ಸಂಪತ್ತು ಸಾರಾಂಶ ಮತ್ತು ಲೆಡ್ಜರ್ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+            "en": "Wealth Summary & Ledger Dashboard"
+          },
+          "caption": {
+            "kn": "ನೈಜ ನಿಧಿ ಆ್ಯಪ್ ಸ್ಕ್ರೀನ್‌ಶಾಟ್ — ₹ ನಿವ್ವಳ ಸಂಪತ್ತು, ಖಾತೆಗಳು, ಖರ್ಚು ಮತ್ತು ವಿಶ್ಲೇಷಣೆಯ ನೋಟ.",
+            "en": "Real Nidhi app preview showing INR net worth, accounts, expenses, and analytics overview."
+          },
+          "device": {
+            "kn": "ಆ್ಯಪ್ ಸ್ಕ್ರೀನ್‌ಶಾಟ್",
+            "en": "App Screenshot"
+          }
+        },
+        {
+          "src": "assets/apps/nidhi/screen-cards.svg",
+          "title": {
+            "kn": "ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್, ಮಾಸಿಕ ಮಿತಿ ಮತ್ತು SMS ಪಾರ್ಸರ್",
+            "en": "Credit Cards, Quotas & SMS Receipt Parser"
+          },
+          "caption": {
+            "kn": "ಸ್ವಯಂಚಾಲಿತ ಬ್ಯಾಂಕ್/UPI SMS ಓದುವಿಕೆ, ಕಾರ್ಡ್ ಬಳಕೆ ಪ್ರಮಾಣ ಮತ್ತು ಮಾಸಿಕ ಖರ್ಚು ಮಿತಿ ಟ್ರ್ಯಾಕಿಂಗ್.",
+            "en": "Automatic Indian bank/UPI SMS parsing, card utilization bars, and monthly spending quotas."
+          },
+          "device": {
+            "kn": "ವೆಬ್ ಮತ್ತು ಆಂಡ್ರಾಯ್ಡ್",
+            "en": "Web & Android"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vaani",
+      "name": "Vaani",
+      "kannadaName": "ವಾಣಿ",
+      "domain": "vaani.siritech.cc",
+      "url": "https://vaani.siritech.cc",
+      "categoryId": "smarthome",
+      "category": {
+        "kn": "ಸ್ಮಾರ್ಟ್ ಹೋಮ್",
+        "en": "Smart Home"
+      },
+      "status": {
+        "kn": "ಚಾಲನೆಯಲ್ಲಿದೆ",
+        "en": "Live"
+      },
+      "accent": "#38bdf8",
+      "tagline": {
+        "kn": "ಹೋಮ್ ಆಡಿಯೋ ಕೇಂದ್ರ, ಮಕ್ಕಳ ವಿಜ್ಞಾನ ಸುದ್ದಿ ಮತ್ತು ಅಲೆಕ್ಸಾ ನಿಯಂತ್ರಣ",
+        "en": "Home audio hub, Kids Science News & Alexa control WebUI"
+      },
+      "summary": {
+        "kn": "ಬ್ಲೂಟೂತ್ ಮೂಲಕ Echo Dot ಗೆ ಯೂಟ್ಯೂಬ್/ಸ್ಥಳೀಯ ಆಡಿಯೋ ಪ್ರಸಾರ, ನಿಗದಿತ ಮಕ್ಕಳ ವಿಜ್ಞಾನ ಸುದ್ದಿ ಮತ್ತು ಅಲೆಕ್ಸಾ ನಿಯಂತ್ರಣಕ್ಕಾಗಿ ಸದಾ ಚಾಲನೆಯ ವೆಬ್ ಇಂಟರ್‌ಫೇಸ್.",
+        "en": "An always-on systemd audio daemon and WebUI for streaming YouTube/local audio to Echo Dot over Bluetooth, scheduling Kids Science News, and controlling Alexa."
+      },
+      "description": {
+        "kn": "ವಾಣಿಯು ಯೂಟ್ಯೂಬ್ ಪ್ಲೇಲಿಸ್ಟ್ ಕ್ಯಾಶ್, PipeWire/PulseAudio ಬ್ಲೂಟೂತ್ A2DP ಆಡಿಯೋ ಪ್ಲೇಬ್ಯಾಕ್, RSS ಆಧಾರಿತ ಮಕ್ಕಳ ವಿಜ್ಞಾನ ಸುದ್ದಿ ಹಾಗೂ Home Assistant ಅಲೆಕ್ಸಾ ಸ್ವಿಚ್‌ಗಳನ್ನು ಒಂದೇ ವೆಬ್ ಇಂಟರ್‌ಫೇಸ್‌ನಲ್ಲಿ ಒದಗಿಸುತ್ತದೆ — ಚಲಿಸಬಲ್ಲ ಫ್ಲೋಟಿಂಗ್ ಪ್ಲೇಯರ್ ಮತ್ತು IST ಅಲಾರಂ ಸಹಿತ.",
+        "en": "Vaani unifies YouTube & playlist caching, local audio playback over PipeWire/PulseAudio Bluetooth A2DP, scheduled Kids Science News RSS briefings, and Home Assistant Alexa smart-home presets in a single zero-build WebUI—complete with a detachable floating player and IST notification alarms."
+      },
+      "platforms": {
+        "kn": ["ವೆಬ್ ಇಂಟರ್‌ಫೇಸ್", "ಲಿನಕ್ಸ್ ಸೇವೆ"],
+        "en": ["WebUI", "Linux Daemon"]
+      },
+      "stack": ["FastAPI", "SQLite", "PipeWire / Bluetooth", "Home Assistant"],
+      "highlights": {
+        "kn": [
+          "ಸ್ಥಳೀಯ MP3 ಕ್ಯಾಶ್ ಸಹಿತ ಯೂಟ್ಯೂಬ್ ಮತ್ತು ಪ್ಲೇಲಿಸ್ಟ್ ಬ್ಲೂಟೂತ್ A2DP ಪ್ರಸಾರ",
+          "ನಿಶ್ಶಬ್ದ ಸಮಯದ ನಿಯಮದೊಂದಿಗೆ RSS ಮಕ್ಕಳ ವಿಜ್ಞಾನ ಸುದ್ದಿ ವೇಳಾಪಟ್ಟಿ",
+          "ಒಂದೇ ಕ್ಲಿಕ್ ಅಲೆಕ್ಸಾ ಸ್ಮಾರ್ಟ್-ಹೋಮ್ ಸ್ವಿಚ್, TTS ಘೋಷಣೆ ಮತ್ತು IST ಅಲಾರಂ",
+          "ಬೇರ್ಪಡಿಸಬಲ್ಲ ಫ್ಲೋಟಿಂಗ್ ಆಡಿಯೋ ಪ್ಲೇಯರ್ ಮತ್ತು ಘೋಷಣೆ ವೇಳೆ ಸ್ವಯಂ ವಿರಾಮ"
+        ],
+        "en": [
+          "YouTube & playlist Bluetooth A2DP streaming with local MP3 cache",
+          "Scheduled Kids Science News briefings from RSS/Atom feeds with quiet hours",
+          "One-click Alexa smart-home presets, TTS announcements & IST alarms",
+          "Detachable floating audio player & auto-pause during announcements"
+        ]
+      },
+      "icon": "assets/apps/vaani/icon.svg",
+      "screenshots": [
+        {
+          "src": "assets/apps/vaani/screen-audio.svg",
+          "title": {
+            "kn": "ಆಡಿಯೋ ಸರತಿ ಮತ್ತು ಬ್ಲೂಟೂತ್ ನಿಯಂತ್ರಣ",
+            "en": "Playback Queue & Bluetooth Audio Control"
+          },
+          "caption": {
+            "kn": "ಯೂಟ್ಯೂಬ್ ಲಿಂಕ್ ಅಥವಾ ಸ್ಥಳೀಯ ಹಾಡುಗಳನ್ನು ಸೇರಿಸಿ, PipeWire ಬ್ಲೂಟೂತ್ ನಿಯಂತ್ರಿಸಿ ಮತ್ತು ಫ್ಲೋಟಿಂಗ್ ಪ್ಲೇಯರ್ ಬಳಸಿ.",
+            "en": "Enqueue YouTube URLs or local tracks, control PipeWire A2DP sinks, and undock the floating audio player."
+          },
+          "device": {
+            "kn": "ವೆಬ್ ಇಂಟರ್‌ಫೇಸ್",
+            "en": "WebUI"
+          }
+        },
+        {
+          "src": "assets/apps/vaani/screen-alexa.svg",
+          "title": {
+            "kn": "ಮಕ್ಕಳ ವಿಜ್ಞಾನ ಸುದ್ದಿ ಮತ್ತು ಅಲೆಕ್ಸಾ ಸ್ಮಾರ್ಟ್-ಹೋಮ್",
+            "en": "Kids Science News & Alexa Smart-Home Hub"
+          },
+          "caption": {
+            "kn": "ವಿಜ್ಞಾನ RSS ಸುದ್ದಿ ವೇಳಾಪಟ್ಟಿ, ಕಸ್ಟಮ್ TTS ಘೋಷಣೆ, Home Assistant ಸ್ವಿಚ್‌ಗಳು ಮತ್ತು IST ಅಲಾರಂಗಳನ್ನು ನಿರ್ವಹಿಸಿ.",
+            "en": "Configure RSS science briefings, custom TTS announcements, one-click Home Assistant switches, and IST alarms."
+          },
+          "device": {
+            "kn": "ವೆಬ್ ಇಂಟರ್‌ಫೇಸ್",
+            "en": "WebUI"
+          }
+        }
+      ]
+    }
+  ]
+}
