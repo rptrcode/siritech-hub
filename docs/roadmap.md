@@ -8,6 +8,7 @@
 | **Catalog Engine** | `js/app.js`, `js/render.js` | Loads `data/apps.json`, handles search, category/app filters, detail modal, and keyboard-navigable lightbox |
 | **App Catalog** | `data/apps.json` | Single source of truth for all hosted `*.siritech.cc` apps, descriptions, highlights, and screenshots |
 | **Visual Assets** | `assets/brand/`, `assets/apps/<id>/` | SiriTech brand logo, per-app icons, and real/preview screenshots |
+| **Design System** *(Planned)* | `docs/design-system.md`, shared Web CSS & Android Compose tokens | Canonical Dark/Light palettes, typography (`Inter` + `Noto Sans Kannada`), radii, and per-app accent tokens shared across all SiriTech web & Android apps |
 | **Hosting Config** | `deploy/Caddyfile.example` | Static `file_server` deployment config for OCI Caddy |
 
 ---
@@ -36,6 +37,16 @@
 - **Exit checks:**
   - `https://siritech.cc` serves over HTTPS with all images loading cleanly.
   - Adding a new app entry to `data/apps.json` renders live without touching HTML/JS.
+
+### Phase 3 — Unified SiriTech Design System (Web & Android Themes) (`Planned`)
+- **Shared Design Tokens & Theme Specification:** Define a canonical SiriTech visual language covering Dark & Light neutral surface hierarchies, semantic status colors, spacing, border radii, elevation/glass effects, bilingual typography (`Inter` + `Noto Sans Kannada`), and per-app accent tokens (`Taranga` `#f59e0b`, `Smruthi` `#818cf8`, `Nidhi` `#10b981`, `Vaani` `#38bdf8`).
+- **Shared Zero-Build Web App Theme:** Create a reusable CSS custom-property theme layer and base UI primitives (cards, modals, chips, buttons, headers, and consistent `System` / `Light` / `Dark` theme persistence) for `siritech.cc`, **Taranga**, **Smruthi**, **Nidhi**, and **Vaani**.
+- **Shared Android Material 3 / Jetpack Compose Theme:** Provide matching Material 3 `ColorScheme` (Dark & Light), `Typography`, and `Shapes` definitions mapped 1:1 to the web design tokens—parameterized by each app's accent color—for **Smruthi**, **Nidhi**, and future Android clients.
+- **Cross-Project Theme Rollout & Visual Parity:** Migrate all SiriTech web apps and Android apps onto the shared theme tokens so the entire suite looks and feels like one cohesive product family.
+- **Exit checks:**
+  - Single canonical token spec documents Dark/Light palettes, typography, radii, and per-app accents.
+  - All SiriTech web apps (`siritech.cc`, Taranga, Smruthi, Nidhi, Vaani) adopt the shared CSS token contract with consistent Dark/Light switching.
+  - All SiriTech Android apps (Smruthi, Nidhi, and any new Android clients) use the matching Material 3 Compose theme tokens and visually align with their web counterparts.
 
 ---
 
