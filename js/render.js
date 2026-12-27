@@ -42,21 +42,12 @@ export function renderFilterPills(container, items, activeValue, onSelect) {
   });
 }
 
-export function renderAppsGrid(container, emptyStateEl, apps, lang, { onOpenApp }) {
-  if (!apps.length) {
-    container.innerHTML = "";
-    emptyStateEl.hidden = false;
-    return;
-  }
-
-  emptyStateEl.hidden = true;
+export function renderAppsGrid(container, apps, lang, { onOpenApp }) {
   container.innerHTML = apps
     .map((app) => {
       const posterSrc = app.poster || app.screenshots?.[0]?.src || app.icon;
       const accent = escapeHtml(app.accent || "#6366f1");
       const { primary, secondary } = getAppTitleParts(app, lang);
-      const tagline = pickText(app.tagline, lang) || pickText(app.summary, lang);
-      const categoryLabel = pickText(app.category, lang);
 
       return `
         <article class="poster-card" style="--app-accent: ${accent}">
@@ -74,7 +65,6 @@ export function renderAppsGrid(container, emptyStateEl, apps, lang, { onOpenApp 
                 loading="lazy"
               />
             </button>
-            <span class="poster-cat-pill">${escapeHtml(categoryLabel)}</span>
             <a
               href="${escapeHtml(app.url)}"
               target="_blank"
@@ -91,14 +81,10 @@ export function renderAppsGrid(container, emptyStateEl, apps, lang, { onOpenApp 
             class="poster-meta-btn"
             data-open-app="${escapeHtml(app.id)}"
           >
-            <div class="poster-title-row">
-              <img src="${escapeHtml(app.icon)}" alt="" class="poster-mini-icon" width="28" height="28" />
-              <h2 class="poster-title">
-                <span>${escapeHtml(primary)}</span>
-                ${secondary ? `<span class="poster-secondary">${escapeHtml(secondary)}</span>` : ""}
-              </h2>
-            </div>
-            <p class="poster-tagline">${escapeHtml(tagline)}</p>
+            <h2 class="poster-title">
+              <span>${escapeHtml(primary)}</span>
+              ${secondary ? `<span class="poster-secondary">${escapeHtml(secondary)}</span>` : ""}
+            </h2>
           </button>
         </article>
       `;

@@ -13,8 +13,6 @@ const state = {
   lang: DEFAULT_LANG,
   site: null,
   apps: [],
-  searchQuery: "",
-  activeCategory: "all",
   activeGalleryApp: "all",
   activeModalAppId: null,
   lightboxItems: [],
@@ -22,13 +20,8 @@ const state = {
 };
 
 const els = {
-  siteTagline: document.getElementById("siteTagline"),
   aboutDescription: document.getElementById("aboutDescription"),
-  searchInput: document.getElementById("searchInput"),
-  categoryFilters: document.getElementById("categoryFilters"),
   appsGrid: document.getElementById("appsGrid"),
-  emptyState: document.getElementById("emptyState"),
-  resetFiltersBtn: document.getElementById("resetFiltersBtn"),
   galleryFilters: document.getElementById("galleryFilters"),
   galleryGrid: document.getElementById("galleryGrid"),
   themeToggle: document.getElementById("themeToggle"),
@@ -105,7 +98,6 @@ function applyLanguageChrome() {
   document.documentElement.lang = lang;
   document.title = t(lang, "pageTitle");
   els.themeToggle.title = t(lang, "themeToggleTitle");
-  els.searchInput.placeholder = t(lang, "searchPlaceholder");
 
   document.querySelectorAll("[data-i18n]").forEach((node) => {
     const key = node.dataset.i18n;
@@ -115,9 +107,6 @@ function applyLanguageChrome() {
     }
   });
 
-  if (state.site?.tagline && els.siteTagline) {
-    els.siteTagline.textContent = pickText(state.site.tagline, lang);
-  }
   if (state.site?.description && els.aboutDescription) {
     els.aboutDescription.textContent = pickText(state.site.description, lang);
   }
@@ -126,41 +115,6 @@ function applyLanguageChrome() {
     const active = btn.dataset.langBtn === lang;
     btn.classList.toggle("active", active);
     btn.setAttribute("aria-pressed", String(active));
-  });
-}
-
-function getCategoryKey(app) {
-  return app.categoryId || pickText(app.category, "en");
-}
-
-function getFilteredApps() {
-  const q = state.searchQuery.trim().toLowerCase();
-  return state.apps.filter((app) => {
-    const matchesCategory = state.activeCategory === "all" || getCategoryKey(app) === state.activeCategory;
-    if (!matchesCategory) return false;
-    if (!q) return true;
-
-    const haystack = [
-      app.name,
-      app.kannadaName,
-      app.domain,
-      pickText(app.category, "kn"),
-      pickText(app.category, "en"),
-      pickText(app.tagline, "kn"),
-      pickText(app.tagline, "en"),
-      pickText(app.summary, "kn"),
-      pickText(app.summary, "en"),
-      ...(pickText(app.platforms, "kn") || []),
-      ...(pickText(app.platforms, "en") || []),
-      ...(app.stack || []),
-      ...(pickText(app.highlights, "kn") || []),
-      ...(pickText(app.highlights, "en") || []),
-    ]
-      .filter(Boolean)
-      .join(" ")
-      .toLowerCase();
-
-    return haystack.includes(q);
   });
 }
 
@@ -182,25 +136,7 @@ function getGalleryItems() {
 }
 
 function refreshApps() {
-  const categoryMap = new Map();
-  for (const app of state.apps) {
-    const key = getCategoryKey(app);
-    if (!categoryMap.has(key)) {
-      categoryMap.set(key, pickText(app.category, state.lang));
-    }
-  }
-
-  const pills = [
-    { value: "all", label: t(state.lang, "allCategories", state.apps.length) },
-    ...[...categoryMap.entries()].map(([value, label]) => ({ value, label })),
-  ];
-
-  renderFilterPills(els.categoryFilters, pills, state.activeCategory, (value) => {
-    state.activeCategory = value;
-    refreshApps();
-  });
-
-  renderAppsGrid(els.appsGrid, els.emptyState, getFilteredApps(), state.lang, {
+  renderAppsGrid(els.appsGrid, state.apps, state.lang, {
     onOpenApp: openAppModal,
   });
 }
@@ -329,18 +265,6 @@ function updateLightboxView() {
 }
 
 function wireEvents() {
-  els.searchInput.addEventListener("input", (event) => {
-    state.searchQuery = event.target.value;
-    refreshApps();
-  });
-
-  els.resetFiltersBtn.addEventListener("click", () => {
-    state.searchQuery = "";
-    state.activeCategory = "all";
-    els.searchInput.value = "";
-    refreshApps();
-  });
-
   els.openGalleryBtn.addEventListener("click", openGalleryModal);
   els.closeGalleryBtn.addEventListener("click", closeGalleryModal);
   els.galleryModal.addEventListener("click", (event) => {

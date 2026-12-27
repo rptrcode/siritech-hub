@@ -232,43 +232,9 @@ code {
 /* Main Wall Stage */
 .wall-main {
   flex: 1;
-  padding: 1.15rem 0 2.5rem;
-}
-
-/* Compact Masthead */
-.masthead {
-  text-align: center;
-  max-width: 720px;
-  margin: 0 auto 0.95rem;
-}
-
-.masthead-tagline {
-  margin: 0 0 0.3rem;
-  font-size: clamp(1.22rem, 2.2vw, 1.62rem);
-  font-weight: 800;
-  letter-spacing: -0.025em;
-  line-height: 1.25;
-}
-
-html[lang="kn"] .masthead-tagline {
-  letter-spacing: -0.01em;
-  line-height: 1.36;
-}
-
-.masthead-hint {
-  margin: 0;
-  font-size: 0.86rem;
-  color: var(--text-muted);
-}
-
-/* Filter & Search Toolbar */
-.wall-toolbar {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
-  gap: 0.65rem;
-  margin-bottom: 1.05rem;
+  padding: 2rem 0 2.5rem;
 }
 
 .filter-pills {
@@ -301,49 +267,11 @@ html[lang="kn"] .masthead-tagline {
   border-color: var(--pill-active-bg);
 }
 
-.search-wrap {
-  position: relative;
-  width: 240px;
-  max-width: 100%;
-}
-
-.search-icon {
-  position: absolute;
-  left: 0.8rem;
-  top: 50%;
-  transform: translateY(-50%);
-  color: var(--text-muted);
-  pointer-events: none;
-}
-
-.search-wrap input {
-  width: 100%;
-  padding: 0.48rem 0.85rem 0.48rem 2.25rem;
-  border-radius: var(--radius-pill);
-  border: 1.5px solid var(--border);
-  background: var(--surface);
-  color: var(--text);
-  font-family: inherit;
-  font-size: 0.85rem;
-  font-weight: 500;
-  outline: none;
-  transition: border-color var(--transition), box-shadow var(--transition);
-}
-
-.search-wrap input::placeholder {
-  color: var(--text-muted);
-}
-
-.search-wrap input:focus {
-  border-color: var(--border-card);
-  box-shadow: 0 0 0 3px rgba(26, 25, 24, 0.08);
-}
-
 /* Tactile Poster Wall Grid */
 .poster-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.15rem;
+  gap: 1.45rem;
 }
 
 .poster-card {
@@ -364,7 +292,7 @@ html[lang="kn"] .masthead-tagline {
 
 .poster-art-wrap {
   position: relative;
-  aspect-ratio: 16 / 9.2;
+  aspect-ratio: 16 / 10;
   overflow: hidden;
   border-bottom: 1.5px solid var(--border-card);
   background: var(--bg-subtle);
@@ -391,20 +319,6 @@ html[lang="kn"] .masthead-tagline {
   transform: scale(1.045);
 }
 
-.poster-cat-pill {
-  position: absolute;
-  left: 0.7rem;
-  top: 0.7rem;
-  padding: 0.22rem 0.62rem;
-  border-radius: var(--radius-pill);
-  font-size: 0.7rem;
-  font-weight: 800;
-  background: rgba(255, 255, 255, 0.92);
-  color: #1a1918;
-  border: 1.5px solid #1a1918;
-  pointer-events: none;
-}
-
 .poster-open-pill {
   position: absolute;
   right: 0.7rem;
@@ -417,10 +331,12 @@ html[lang="kn"] .masthead-tagline {
   color: #ffffff;
   border: 1.5px solid #1a1918;
   box-shadow: 0 2px 0 rgba(0, 0, 0, 0.2);
-  transition: transform var(--transition), background var(--transition), color var(--transition);
+  opacity: 0.92;
+  transition: transform var(--transition), background var(--transition), opacity var(--transition);
 }
 
 .poster-open-pill:hover {
+  opacity: 1;
   transform: scale(1.05);
   background: var(--app-accent, #1a1918);
   color: #ffffff;
@@ -428,62 +344,34 @@ html[lang="kn"] .masthead-tagline {
 
 .poster-meta-btn {
   display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  text-align: left;
-  gap: 0.32rem;
-  padding: 0.78rem 0.95rem 0.85rem;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0.68rem 0.9rem;
   border: none;
   background: transparent;
   color: inherit;
   cursor: pointer;
   width: 100%;
-  flex: 1;
-}
-
-.poster-title-row {
-  display: flex;
-  align-items: center;
-  gap: 0.55rem;
-  width: 100%;
-}
-
-.poster-mini-icon {
-  width: 28px;
-  height: 28px;
-  border-radius: 8px;
-  object-fit: cover;
-  border: 1px solid var(--border);
-  flex-shrink: 0;
 }
 
 .poster-title {
   margin: 0;
-  font-size: 1.06rem;
+  font-size: 0.95rem;
   font-weight: 800;
-  letter-spacing: -0.015em;
-  display: flex;
+  letter-spacing: -0.01em;
+  display: inline-flex;
   align-items: baseline;
+  justify-content: center;
   flex-wrap: wrap;
-  gap: 0.4rem;
+  gap: 0.38rem;
   line-height: 1.25;
 }
 
 .poster-secondary {
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   font-weight: 600;
   color: var(--text-muted);
-}
-
-.poster-tagline {
-  margin: 0;
-  font-size: 0.86rem;
-  color: var(--text-secondary);
-  line-height: 1.48;
-  display: -webkit-box;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
 }
 
 /* Empty State */
@@ -1054,21 +942,13 @@ html[lang="kn"] .masthead-tagline {
 
 @media (max-width: 640px) {
   .wall-main {
+    display: block;
     padding: 1.25rem 0 2.5rem;
   }
 
   .poster-grid {
     grid-template-columns: 1fr;
     gap: 1.1rem;
-  }
-
-  .wall-toolbar {
-    flex-direction: column;
-    align-items: stretch;
-  }
-
-  .search-wrap {
-    width: 100%;
   }
 
   .nav-pill-btn {
