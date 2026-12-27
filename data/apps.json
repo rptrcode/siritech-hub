@@ -227,21 +227,6 @@
       "icon": "assets/apps/nidhi/icon.svg",
       "screenshots": [
         {
-          "src": "assets/apps/nidhi/screen-dashboard.webp",
-          "title": {
-            "kn": "ಸಂಪತ್ತು ಸಾರಾಂಶ ಮತ್ತು ಲೆಡ್ಜರ್ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
-            "en": "Wealth Summary & Ledger Dashboard"
-          },
-          "caption": {
-            "kn": "ನೈಜ ನಿಧಿ ಆ್ಯಪ್ ಸ್ಕ್ರೀನ್‌ಶಾಟ್ — ₹ ನಿವ್ವಳ ಸಂಪತ್ತು, ಖಾತೆಗಳು, ಖರ್ಚು ಮತ್ತು ವಿಶ್ಲೇಷಣೆಯ ನೋಟ.",
-            "en": "Real Nidhi app preview showing INR net worth, accounts, expenses, and analytics overview."
-          },
-          "device": {
-            "kn": "ಆ್ಯಪ್ ಸ್ಕ್ರೀನ್‌ಶಾಟ್",
-            "en": "App Screenshot"
-          }
-        },
-        {
           "src": "assets/apps/nidhi/screen-cards.svg",
           "title": {
             "kn": "ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್, ಮಾಸಿಕ ಮಿತಿ ಮತ್ತು SMS ಪಾರ್ಸರ್",
