@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="in-bg" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#in-bg)"/>
+  <!-- Piano keys + music note -->
+  <rect x="14" y="32" width="36" height="18" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+  <path d="M23 32V50M32 32V50M41 32V50" stroke="#8b5cf6" stroke-width="1.5"/>
+  <rect x="20.5" y="32" width="4.5" height="10" rx="1.5" fill="#1e1b4b"/>
+  <rect x="29.5" y="32" width="4.5" height="10" rx="1.5" fill="#1e1b4b"/>
+  <rect x="38.5" y="32" width="4.5" height="10" rx="1.5" fill="#1e1b4b"/>
+  <path d="M28 27V16L42 13V24" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="25.5" cy="27" r="3" fill="#fde68a"/>
+  <circle cx="39.5" cy="24" r="3" fill="#fde68a"/>
+</svg>

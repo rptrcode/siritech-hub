@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="pk-bg" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#e11d48"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#pk-bg)"/>
+  <!-- Open book & house roof motif -->
+  <path d="M16 26L32 15L48 26" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18 29C22 27 28 27 32 30C36 27 42 27 46 29V46C42 44 36 44 32 47C28 44 22 44 18 46V29Z" fill="#ffffff" fill-opacity="0.18" stroke="#ffffff" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M32 30V47" stroke="#ffffff" stroke-width="2.2"/>
+</svg>

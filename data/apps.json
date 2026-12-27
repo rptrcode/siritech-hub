@@ -338,6 +338,168 @@
           }
         }
       ]
+    },
+    {
+      "id": "pustaka",
+      "name": "Pustaka Mane",
+      "kannadaName": "ಪುಸ್ತಕ ಮನೆ",
+      "domain": "pustaka.siritech.cc",
+      "url": "https://pustaka.siritech.cc",
+      "categoryId": "reading",
+      "category": {
+        "kn": "ಓದು ಮತ್ತು ಗ್ರಂಥಾಲಯ",
+        "en": "Reading & Library"
+      },
+      "status": {
+        "kn": "ಚಾಲನೆಯಲ್ಲಿದೆ",
+        "en": "Live"
+      },
+      "accent": "#f97316",
+      "tagline": {
+        "kn": "EPUB, PDF, Markdown ಮತ್ತು ಕಾಮಿಕ್ಸ್‌ಗಾಗಿ ಆಫ್‌ಲೈನ್-ಮೊದಲ ಡಿಜಿಟಲ್ ಗ್ರಂಥಾಲಯ",
+        "en": "Offline-first personal digital library for EPUB, PDF, Markdown & comics"
+      },
+      "summary": {
+        "kn": "EPUB, MOBI/AZW3, PDF, Markdown ಮತ್ತು CBR/CBZ/CB7 ಕಾಮಿಕ್ಸ್ ಓದಲು, ಶೆಲ್ಫ್‌ಗಳಲ್ಲಿ ಜೋಡಿಸಲು ಹಾಗೂ ಆಫ್‌ಲೈನ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು ಸ್ವಂತ-ಹೋಸ್ಟ್ PWA ಗ್ರಂಥಾಲಯ.",
+        "en": "A self-hosted offline-capable PWA to read, organize, and sync EPUB, MOBI/AZW3, FB2, PDF, Markdown, and CBR/CBZ/CB7 comics across devices."
+      },
+      "description": {
+        "kn": "ಪುಸ್ತಕ ಮನೆಯು ವೈಯಕ್ತಿಕ ಇ-ಪುಸ್ತಕಗಳು, PDF ದಾಖಲೆಗಳು, Markdown ಟಿಪ್ಪಣಿಗಳು ಹಾಗೂ ಕಾಮಿಕ್ಸ್‌ಗಳನ್ನು ಒಂದೇ ಸುಂದರ ಆಫ್‌ಲೈನ್-ಮೊದಲ PWA ನಲ್ಲಿ ಒಟ್ಟುಗೂಡಿಸುತ್ತದೆ. foliate-js ಇ-ಬುಕ್ ರೀಡರ್, PDF.js, ಪುಟ-ಪುಟ ಸ್ಟ್ರೀಮಿಂಗ್ ಕಾಮಿಕ್ ರೀಡರ್, ಸ್ಥಳೀಯ ಫೋಲ್ಡರ್ ಸ್ಕ್ಯಾನಿಂಗ್ ಮತ್ತು ಸಾಧನಗಳ ನಡುವೆ ಓದುವ ಪ್ರಗತಿ ಸಿಂಕ್ ಸೌಲಭ್ಯಗಳಿವೆ.",
+        "en": "Pustaka Mane unifies reflowable ebooks (EPUB/MOBI/AZW3/FB2 via foliate-js), PDFs (PDF.js), Markdown/TXT notes, and server-streamed CBR/CBZ/CB7 comics in one installable PWA. Watch local folders or upload files directly, organize by shelves/series, and download books offline with synced reading progress."
+      },
+      "platforms": {
+        "kn": ["ವೆಬ್ PWA", "ಮೊಬೈಲ್ ಮತ್ತು ಡೆಸ್ಕ್‌ಟಾಪ್"],
+        "en": ["Web PWA", "Mobile & Desktop"]
+      },
+      "stack": ["FastAPI", "SQLite", "React + Vite PWA", "foliate-js + PDF.js"],
+      "highlights": {
+        "kn": [
+          "EPUB, MOBI/AZW3, FB2, PDF, Markdown ಮತ್ತು TXT ಗೆ ನೈಜ ಬ್ರೌಸರ್ ರೀಡರ್",
+          "ಮೊಬೈಲ್‌ನಲ್ಲಿ ತಕ್ಷಣ ತೆರೆಯುವ CBR/CBZ/CB7 ಕಾಮಿಕ್ಸ್ ಮತ್ತು ವೆಬ್‌ಟೂನ್/RTL ಮೋಡ್",
+          "ಸ್ಥಳೀಯ ಫೋಲ್ಡರ್ ಸ್ಕ್ಯಾನ್ ಮತ್ತು ಡ್ರ್ಯಾಗ್-ಅಂಡ್-ಡ್ರಾಪ್ ಪುಸ್ತಕ ಅಪ್‌ಲೋಡ್",
+          "OPFS/IndexedDB ಆಫ್‌ಲೈನ್ ಡೌನ್‌ಲೋಡ್ ಮತ್ತು ಓದುವ ಪ್ರಗತಿ ಸಿಂಕ್"
+        ],
+        "en": [
+          "Native hybrid reader for EPUB, MOBI/AZW3, FB2, PDF, Markdown & TXT",
+          "Server-streamed CBR/CBZ/CB7 comics with spread, webtoon & RTL manga modes",
+          "Local folder watching & drag-and-drop PWA book uploads (up to 500 MB)",
+          "Offline OPFS/IndexedDB downloads with shelves, series & progress sync"
+        ]
+      },
+      "icon": "assets/apps/pustaka/icon.svg",
+      "screenshots": [
+        {
+          "src": "assets/apps/pustaka/screen-library.svg",
+          "title": {
+            "kn": "ವೈಯಕ್ತಿಕ ಡಿಜಿಟಲ್ ಗ್ರಂಥಾಲಯ ಮತ್ತು ಶೆಲ್ಫ್‌ಗಳು",
+            "en": "Personal Digital Library & Shelves"
+          },
+          "caption": {
+            "kn": "EPUB, PDF, Markdown ಮತ್ತು CBZ ಕಾಮಿಕ್ಸ್‌ಗಳನ್ನು ಶೆಲ್ಫ್‌ಗಳು, ಸರಣಿ ಮತ್ತು ಓದುವ ಸ್ಥಿತಿಗಳೊಂದಿಗೆ ಹುಡುಕಿ ಮತ್ತು ನಿರ್ವಹಿಸಿ.",
+            "en": "Browse EPUB, PDF, Markdown, and CBZ comics with shelves, series grouping, and live reading progress."
+          },
+          "device": {
+            "kn": "ವೆಬ್ PWA",
+            "en": "Web PWA"
+          }
+        },
+        {
+          "src": "assets/apps/pustaka/screen-reader.svg",
+          "title": {
+            "kn": "ಬಹು-ಸ್ವರೂಪದ ಆಫ್‌ಲೈನ್ ರೀಡರ್",
+            "en": "Multi-Format Offline Reader"
+          },
+          "caption": {
+            "kn": "ಥೀಮ್, ಅಕ್ಷರ ಗಾತ್ರ, ಹೈಲೈಟ್‌ಗಳು ಮತ್ತು ಎರಡು-ಪುಟಗಳ ನೋಟದೊಂದಿಗೆ ಆರಾಮದಾಯಕ ಓದುವ ಅನುಭವ.",
+            "en": "Comfortable reading with customizable typography, themes, highlights, TOC, and two-page spreads."
+          },
+          "device": {
+            "kn": "ವೆಬ್ ಮತ್ತು ಮೊಬೈಲ್",
+            "en": "Web & Mobile"
+          }
+        }
+      ]
+    },
+    {
+      "id": "inchara",
+      "name": "Inchara Tunes",
+      "kannadaName": "ಇಂಚರ",
+      "domain": "inchara.siritech.cc",
+      "url": "https://inchara.siritech.cc",
+      "categoryId": "media",
+      "category": {
+        "kn": "ಮಾಧ್ಯಮ ಮತ್ತು ಆಡಿಯೋ",
+        "en": "Media & Audio"
+      },
+      "status": {
+        "kn": "ಚಾಲನೆಯಲ್ಲಿದೆ",
+        "en": "Live"
+      },
+      "accent": "#ec4899",
+      "tagline": {
+        "kn": "ಕೀಬೋರ್ಡ್ ಸ್ವರ ಪತ್ತೆ, ಗಾಯನ/ವಾದ್ಯ ವಿಭಜನೆ ಮತ್ತು ಅಭ್ಯಾಸ ಸ್ಟುಡಿಯೋ",
+        "en": "Keyboard note extraction, vocal/stem separation & music practice studio"
+      },
+      "summary": {
+        "kn": "MP3/WAV ಅಥವಾ ಯೂಟ್ಯೂಬ್ ಹಾಡುಗಳಿಂದ ಗಾಯನ ಮತ್ತು ವಾದ್ಯಗಳನ್ನು ಬೇರ್ಪಡಿಸಿ, ಪಾಶ್ಚಾತ್ಯ/ಸರಿಗಮ ಸ್ವರಗಳು, ಶೀಟ್ ಮ್ಯೂಸಿಕ್ ಮತ್ತು ವರ್ಚುವಲ್ ಪಿಯಾನೋದಲ್ಲಿ ಅಭ್ಯಾಸ ಮಾಡಿ.",
+        "en": "Separate vocals and instruments from MP3/WAV uploads or YouTube links, extract MIDI/MusicXML & Sargam keyboard notes, and practice on a built-in synth."
+      },
+      "description": {
+        "kn": "ಇಂಚರವು ಸಂಗೀತ ಮತ್ತು ಕೀಬೋರ್ಡ್ ಅಭ್ಯಾಸಕ್ಕಾಗಿ ರೂಪಿಸಿದ ಖಾಸಗಿ ವೆಬ್ ಸ್ಟುಡಿಯೋ. ಹಾಡುಗಳನ್ನು ನಷ್ಟರಹಿತ FLAC ಗೆ ಪರಿವರ್ತಿಸಿ Colab T4 GPU (Demucs + Basic Pitch) ಮೂಲಕ ಗಾಯನ ಮತ್ತು ವಾದ್ಯಗಳನ್ನು ಬೇರ್ಪಡಿಸುತ್ತದೆ; A-B ಲೂಪ್, ವೇಗ ನಿಯಂತ್ರಣ, ಟ್ರಾನ್ಸ್‌ಪೋಸ್, CT-S1 ಟೋನ್ ಸಿಂಥ್ ಮತ್ತು ಮುದ್ರಿಸಬಹುದಾದ ಹಾಡುಪುಸ್ತಕದೊಂದಿಗೆ.",
+        "en": "Inchara Tunes is a private music practice studio powered by FastAPI, SQLite, and optional Colab T4 GPU (Demucs + Basic Pitch). Separate vocals and instrumentals, slice A-B loops with pitch-preserved tempo control, view Western/Sargam/sheet notation, play 28 offline CT-S1 synth voices, and print songbooks."
+      },
+      "platforms": {
+        "kn": ["ವೆಬ್ ಸ್ಟುಡಿಯೋ", "Colab T4 GPU"],
+        "en": ["Web Studio", "Colab T4 GPU"]
+      },
+      "stack": ["FastAPI", "SQLite", "Demucs + Basic Pitch", "Web Audio Synth"],
+      "highlights": {
+        "kn": [
+          "MP3/WAV ಮತ್ತು ಯೂಟ್ಯೂಬ್ ಹಾಡುಗಳಿಂದ ಗಾಯನ ಮತ್ತು ವಾದ್ಯ ಬೇರ್ಪಡಿಕೆ (FLAC)",
+          "ಪಾಶ್ಚಾತ್ಯ (C4 D4 E4), ಸರಿಗಮ (Sa Re Ga) ಹಾಗೂ MusicXML ಶೀಟ್ ಮ್ಯೂಸಿಕ್",
+          "A-B ಲೂಪ್, ವೇಗ ನಿಯಂತ್ರಣ, ಟ್ರಾನ್ಸ್‌ಪೋಸ್ ಮತ್ತು 28 CT-S1 ವರ್ಚುವಲ್ ಪಿಯಾನೋ ಧ್ವನಿಗಳು",
+          "MIDI / MusicXML ರಫ್ತು ಮತ್ತು ಮುದ್ರಿಸಬಹುದಾದ ಹಾಡುಪುಸ್ತಕ ನಿರ್ಮಾಣ"
+        ],
+        "en": [
+          "Vocal & instrumental stem separation from MP3/WAV uploads or YouTube",
+          "Western (C4 D4 E4), Indian Sargam (Sa Re Ga) & MusicXML sheet notation",
+          "A-B loop, pitch-preserved speed control, transpose & 28 CT-S1 synth voices",
+          "MIDI / MusicXML export, audio clip trimmer & printable songbook builder"
+        ]
+      },
+      "icon": "assets/apps/inchara/icon.svg",
+      "screenshots": [
+        {
+          "src": "assets/apps/inchara/screen-studio.svg",
+          "title": {
+            "kn": "ಸ್ಟೆಮ್ ವಿಭಜನೆ, A-B ಲೂಪ್ ಮತ್ತು ವರ್ಚುವಲ್ ಪಿಯಾನೋ",
+            "en": "Stem Separation, A-B Loop & Virtual Piano"
+          },
+          "caption": {
+            "kn": "ವೇಗ ನಿಯಂತ್ರಣ, ಗಾಯನ/ವಾದ್ಯ ಬದಲಾವಣೆ ಮತ್ತು ಲೈವ್ ಕೀಬೋರ್ಡ್ ಹೈಲೈಟ್‌ನೊಂದಿಗೆ ಹಾಡುಗಳನ್ನು ಅಭ್ಯಾಸ ಮಾಡಿ.",
+            "en": "Switch between Original, Instrumental, and Vocals stems with A-B slicing and live keyboard note highlighting."
+          },
+          "device": {
+            "kn": "ವೆಬ್ ಸ್ಟುಡಿಯೋ",
+            "en": "Web Studio"
+          }
+        },
+        {
+          "src": "assets/apps/inchara/screen-piano.svg",
+          "title": {
+            "kn": "CT-S1 ಸಿಂಥ್ ಟೋನ್‌ಗಳು ಮತ್ತು ಮುದ್ರಿಸಬಹುದಾದ ಹಾಡುಪುಸ್ತಕ",
+            "en": "CT-S1 Synth Voices & Printable Songbook"
+          },
+          "caption": {
+            "kn": "28 ಆಫ್‌ಲೈನ್ ವಾದ್ಯ ಧ್ವನಿಗಳು, ಸರಿಗಮ ಸ್ವರಗಳು ಹಾಗೂ ಮುದ್ರಿಸಬಹುದಾದ ಶೀಟ್ ಮ್ಯೂಸಿಕ್ ರಫ್ತು.",
+            "en": "28 offline instrument voices, Sargam scale mapping, MIDI/MusicXML export, and multi-page printable songbooks."
+          },
+          "device": {
+            "kn": "ವೆಬ್ ಸ್ಟುಡಿಯೋ",
+            "en": "Web Studio"
+          }
+        }
+      ]
     }
   ]
 }

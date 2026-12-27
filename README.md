@@ -10,6 +10,8 @@ A zero-build, static showcase website for **`siritech.cc`** that highlights ever
 | **Smruthi** | ಸ್ಮೃತಿ | [`smruthi.siritech.cc`](https://smruthi.siritech.cc) | Personal & Productivity |
 | **Nidhi** | ನಿಧಿ | [`nidhi.siritech.cc`](https://nidhi.siritech.cc) | Finance |
 | **Vaani** | ವಾಣಿ | [`vaani.siritech.cc`](https://vaani.siritech.cc) | Smart Home |
+| **Pustaka Mane** | ಪುಸ್ತಕ ಮನೆ | [`pustaka.siritech.cc`](https://pustaka.siritech.cc) | Reading & Library |
+| **Inchara Tunes** | ಇಂಚರ | [`inchara.siritech.cc`](https://inchara.siritech.cc) | Media & Audio |
 
 ## Architecture Overview & Status
 
@@ -48,6 +50,7 @@ python3 -m http.server 8088
 | Document | Purpose |
 | --- | --- |
 | [AGENTS.md](AGENTS.md) | Project-specific agent rules, conventions, and architecture boundaries |
+| [docs/architecture.md](docs/architecture.md) | Living architecture blueprint: OCI edge, unified SSH tunnel, port registry & onboarding checklist |
 | [docs/roadmap.md](docs/roadmap.md) | Target architecture components, numbered delivery phases, and exit checks |
 | [docs/features.md](docs/features.md) | Master committed feature catalog with difficulty, priority, and status |
 | [docs/ideas.md](docs/ideas.md) | Uncommitted / parking-lot ideas and future enhancement candidates |

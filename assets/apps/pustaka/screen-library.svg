@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <linearGradient id="pk-scr-bg" x1="0" y1="0" x2="1200" y2="750" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#17111a"/>
+      <stop offset="100%" stop-color="#241522"/>
+    </linearGradient>
+    <linearGradient id="pk-acc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#e11d48"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#pk-scr-bg)"/>
+
+  <!-- Sidebar -->
+  <rect x="36" y="36" width="248" height="678" rx="22" fill="#211826" stroke="#ffffff" stroke-opacity="0.08"/>
+  <rect x="60" y="64" width="40" height="40" rx="12" fill="url(#pk-acc)"/>
+  <text x="112" y="84" fill="#ffffff" font-family="system-ui, sans-serif" font-size="20" font-weight="700">ಪುಸ್ತಕ ಮನೆ</text>
+  <text x="112" y="102" fill="#fda4af" font-family="system-ui, sans-serif" font-size="13">Pustaka Mane</text>
+
+  <rect x="56" y="136" width="208" height="44" rx="12" fill="#f97316" fill-opacity="0.22" stroke="#fb923c" stroke-opacity="0.45"/>
+  <text x="80" y="163" fill="#ffffff" font-family="system-ui, sans-serif" font-size="15" font-weight="600">📚 All Books &amp; Comics</text>
+  <text x="80" y="216" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="15">🔖 Continue Reading</text>
+  <text x="80" y="262" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="15">🗂 Shelves &amp; Series</text>
+  <text x="80" y="308" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="15">⬇ Offline Library</text>
+  <text x="80" y="354" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="15">⬆ Upload / Watch</text>
+
+  <rect x="56" y="608" width="208" height="80" rx="14" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.07"/>
+  <text x="74" y="638" fill="#34d399" font-family="system-ui, sans-serif" font-size="13" font-weight="700">● OFFLINE-FIRST PWA</text>
+  <text x="74" y="660" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12">EPUB · PDF · MD · CBZ/CBR</text>
+
+  <!-- Header -->
+  <text x="320" y="88" fill="#ffffff" font-family="system-ui, sans-serif" font-size="28" font-weight="700">Personal Digital Library</text>
+  <rect x="320" y="110" width="520" height="42" rx="12" fill="#211826" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="342" y="136" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14">Search titles, authors, series, tags...</text>
+  <rect x="980" y="110" width="180" height="42" rx="12" fill="url(#pk-acc)"/>
+  <text x="1024" y="136" fill="#ffffff" font-family="system-ui, sans-serif" font-size="14" font-weight="700">+ Upload Book</text>
+
+  <!-- Book Cards Grid -->
+  <rect x="320" y="182" width="192" height="252" rx="16" fill="#261c2c" stroke="#ffffff" stroke-opacity="0.09"/>
+  <rect x="338" y="200" width="156" height="154" rx="10" fill="#7c2d12"/>
+  <text x="352" y="255" fill="#fed7aa" font-family="system-ui, sans-serif" font-size="17" font-weight="700">Malgudi Days</text>
+  <text x="352" y="280" fill="#fdba74" font-family="system-ui, sans-serif" font-size="12">R. K. Narayan</text>
+  <rect x="352" y="316" width="56" height="22" rx="6" fill="#000000" fill-opacity="0.35"/>
+  <text x="364" y="331" fill="#ffffff" font-family="system-ui, sans-serif" font-size="11" font-weight="700">EPUB</text>
+  <rect x="338" y="370" width="156" height="6" rx="3" fill="#ffffff" fill-opacity="0.12"/>
+  <rect x="338" y="370" width="106" height="6" rx="3" fill="#f97316"/>
+  <text x="338" y="402" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="13" font-weight="600">68% · Reading</text>
+
+  <rect x="536" y="182" width="192" height="252" rx="16" fill="#261c2c" stroke="#ffffff" stroke-opacity="0.09"/>
+  <rect x="554" y="200" width="156" height="154" rx="10" fill="#1e3a5f"/>
+  <text x="568" y="255" fill="#bae6fd" font-family="system-ui, sans-serif" font-size="17" font-weight="700">System Design</text>
+  <text x="568" y="280" fill="#7dd3fc" font-family="system-ui, sans-serif" font-size="12">Architecture Notes</text>
+  <rect x="568" y="316" width="48" height="22" rx="6" fill="#000000" fill-opacity="0.35"/>
+  <text x="580" y="331" fill="#ffffff" font-family="system-ui, sans-serif" font-size="11" font-weight="700">PDF</text>
+  <rect x="554" y="370" width="156" height="6" rx="3" fill="#ffffff" fill-opacity="0.12"/>
+  <rect x="554" y="370" width="64" height="6" rx="3" fill="#38bdf8"/>
+  <text x="554" y="402" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="13" font-weight="600">41% · Offline</text>
+
+  <rect x="752" y="182" width="192" height="252" rx="16" fill="#261c2c" stroke="#ffffff" stroke-opacity="0.09"/>
+  <rect x="770" y="200" width="156" height="154" rx="10" fill="#4c1d95"/>
+  <text x="784" y="255" fill="#e9d5ff" font-family="system-ui, sans-serif" font-size="17" font-weight="700">Amar Chitra</text>
+  <text x="784" y="280" fill="#c4b5fd" font-family="system-ui, sans-serif" font-size="12">Comic Series · #12</text>
+  <rect x="784" y="316" width="52" height="22" rx="6" fill="#000000" fill-opacity="0.35"/>
+  <text x="797" y="331" fill="#ffffff" font-family="system-ui, sans-serif" font-size="11" font-weight="700">CBZ</text>
+  <rect x="770" y="370" width="156" height="6" rx="3" fill="#ffffff" fill-opacity="0.12"/>
+  <rect x="770" y="370" width="136" height="6" rx="3" fill="#a855f7"/>
+  <text x="770" y="402" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="13" font-weight="600">88% · Streamed</text>
+
+  <rect x="968" y="182" width="192" height="252" rx="16" fill="#261c2c" stroke="#ffffff" stroke-opacity="0.09"/>
+  <rect x="986" y="200" width="156" height="154" rx="10" fill="#064e3b"/>
+  <text x="1000" y="255" fill="#a7f3d0" font-family="system-ui, sans-serif" font-size="17" font-weight="700">Kannada Notes</text>
+  <text x="1000" y="280" fill="#6ee7b7" font-family="system-ui, sans-serif" font-size="12">Markdown &amp; Docs</text>
+  <rect x="1000" y="316" width="44" height="22" rx="6" fill="#000000" fill-opacity="0.35"/>
+  <text x="1012" y="331" fill="#ffffff" font-family="system-ui, sans-serif" font-size="11" font-weight="700">MD</text>
+  <rect x="986" y="370" width="156" height="6" rx="3" fill="#ffffff" fill-opacity="0.12"/>
+  <rect x="986" y="370" width="156" height="6" rx="3" fill="#10b981"/>
+  <text x="986" y="402" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="13" font-weight="600">100% · Finished</text>
+
+  <!-- Bottom Formats Banner -->
+  <rect x="320" y="466" width="840" height="248" rx="20" fill="#211826" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="352" y="510" fill="#ffffff" font-family="system-ui, sans-serif" font-size="20" font-weight="700">Hybrid Multi-Format Reader Engine</text>
+  <text x="352" y="544" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="15">• Reflowable Ebooks (EPUB, MOBI, AZW3, FB2) via foliate-js</text>
+  <text x="352" y="578" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="15">• PDF Documents via PDF.js with selectable text &amp; outlines</text>
+  <text x="352" y="612" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="15">• Comics &amp; Manga (CBR, CBZ, CB7) streamed page-by-page with Webtoon &amp; RTL modes</text>
+  <text x="352" y="646" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="15">• Offline OPFS/IndexedDB downloads &amp; reading progress sync across devices</text>
+</svg>

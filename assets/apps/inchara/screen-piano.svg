@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <linearGradient id="in-pn-bg" x1="0" y1="0" x2="1200" y2="750" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#131020"/>
+      <stop offset="100%" stop-color="#221431"/>
+    </linearGradient>
+    <linearGradient id="in-pn-acc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#in-pn-bg)"/>
+
+  <rect x="48" y="42" width="1104" height="666" rx="22" fill="#1d1830" stroke="#ffffff" stroke-opacity="0.09"/>
+  <text x="88" y="96" fill="#ffffff" font-family="system-ui, sans-serif" font-size="24" font-weight="700">Casio CT-S1 Tone Synth &amp; Printable Songbook</text>
+  <text x="88" y="128" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="15">28 Offline Voices · Dual-Tone Layer &amp; Reverb · MIDI &amp; MusicXML Export</text>
+
+  <!-- Tone Preset Cards -->
+  <rect x="88" y="164" width="242" height="136" rx="16" fill="#2a2042" stroke="#ec4899" stroke-opacity="0.5"/>
+  <text x="112" y="206" fill="#f9a8d4" font-family="system-ui, sans-serif" font-size="13" font-weight="700">PIANO · STANDARD</text>
+  <text x="112" y="236" fill="#ffffff" font-family="system-ui, sans-serif" font-size="18" font-weight="700">German Grand</text>
+  <text x="112" y="266" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13">Reverb: Hall · Layer: Strings</text>
+
+  <rect x="352" y="164" width="242" height="136" rx="16" fill="#251d3a" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="376" y="206" fill="#a5b4fc" font-family="system-ui, sans-serif" font-size="13" font-weight="700">ORGAN · BANSURI</text>
+  <text x="376" y="236" fill="#ffffff" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Indian Flute</text>
+  <text x="376" y="266" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13">+1 Oct · Sargam Sa Re Ga</text>
+
+  <rect x="616" y="164" width="242" height="136" rx="16" fill="#251d3a" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="640" y="206" fill="#fcd34d" font-family="system-ui, sans-serif" font-size="13" font-weight="700">CASIO RETRO · MODERN</text>
+  <text x="640" y="236" fill="#ffffff" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Sitar / Veena</text>
+  <text x="640" y="266" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13">Plucked VZ-1 PD/FM Voice</text>
+
+  <rect x="880" y="164" width="232" height="136" rx="16" fill="#251d3a" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="904" y="206" fill="#6ee7b7" font-family="system-ui, sans-serif" font-size="13" font-weight="700">STRINGS · VINTAGE</text>
+  <text x="904" y="236" fill="#ffffff" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Carnatic Violin</text>
+  <text x="904" y="266" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13">Tempo 0.5x – 1.25x Practice</text>
+
+  <!-- Printable Sheet Card -->
+  <rect x="88" y="336" width="1024" height="332" rx="18" fill="#f8fafc"/>
+  <text x="126" y="388" fill="#0f172a" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Printable Songbook &amp; MusicXML Sheet</text>
+  <text x="126" y="420" fill="#475569" font-family="system-ui, sans-serif" font-size="14">Key: C Major · Transpose: 0 · Export .mid / .musicxml / Print PDF</text>
+  <g stroke="#94a3b8" stroke-width="1.8">
+    <line x1="126" y1="470" x2="1074" y2="470"/>
+    <line x1="126" y1="488" x2="1074" y2="488"/>
+    <line x1="126" y1="506" x2="1074" y2="506"/>
+    <line x1="126" y1="524" x2="1074" y2="524"/>
+    <line x1="126" y1="542" x2="1074" y2="542"/>
+  </g>
+  <g fill="#7c3aed">
+    <ellipse cx="210" cy="524" rx="11" ry="8"/><rect x="219" y="476" width="3" height="48"/>
+    <ellipse cx="300" cy="506" rx="11" ry="8"/><rect x="309" y="458" width="3" height="48"/>
+    <ellipse cx="390" cy="488" rx="11" ry="8"/><rect x="399" y="440" width="3" height="48"/>
+    <ellipse cx="480" cy="470" rx="11" ry="8"/><rect x="489" y="422" width="3" height="48"/>
+    <ellipse cx="590" cy="488" rx="11" ry="8"/><rect x="599" y="440" width="3" height="48"/>
+    <ellipse cx="680" cy="506" rx="11" ry="8"/><rect x="689" y="458" width="3" height="48"/>
+    <ellipse cx="770" cy="524" rx="11" ry="8"/><rect x="779" y="476" width="3" height="48"/>
+    <ellipse cx="880" cy="506" rx="11" ry="8"/><rect x="889" y="458" width="3" height="48"/>
+  </g>
+  <rect x="126" y="592" width="170" height="40" rx="10" fill="url(#in-pn-acc)"/>
+  <text x="156" y="617" fill="#ffffff" font-family="system-ui, sans-serif" font-size="14" font-weight="700">🖨 Print Songbook</text>
+</svg>
