@@ -1,7 +1,7 @@
 import { pickText, t } from "./i18n.js";
 
 /**
- * DOM rendering helpers for the SiriTech app showcase, gallery, modal, and lightbox.
+ * DOM rendering helpers for the SiriTech poster wall, gallery modal, app detail modal, and lightbox.
  */
 
 function escapeHtml(value = "") {
@@ -18,27 +18,6 @@ function getAppTitleParts(app, lang) {
     return { primary: app.kannadaName, secondary: app.name };
   }
   return { primary: app.name, secondary: app.kannadaName || "" };
-}
-
-export function renderHeroStats(container, apps, lang) {
-  const totalApps = apps.length;
-  const totalShots = apps.reduce((sum, app) => sum + (app.screenshots?.length || 0), 0);
-  const categories = new Set(apps.map((app) => app.categoryId || pickText(app.category, "en"))).size;
-
-  container.innerHTML = `
-    <div class="stat-card">
-      <span class="stat-value">${totalApps}</span>
-      <span class="stat-label">${escapeHtml(t(lang, "statApps"))}</span>
-    </div>
-    <div class="stat-card">
-      <span class="stat-value">${categories}</span>
-      <span class="stat-label">${escapeHtml(t(lang, "statCategories"))}</span>
-    </div>
-    <div class="stat-card">
-      <span class="stat-value">${totalShots}</span>
-      <span class="stat-label">${escapeHtml(t(lang, "statScreens"))}</span>
-    </div>
-  `;
 }
 
 export function renderFilterPills(container, items, activeValue, onSelect) {
@@ -73,73 +52,54 @@ export function renderAppsGrid(container, emptyStateEl, apps, lang, { onOpenApp 
   emptyStateEl.hidden = true;
   container.innerHTML = apps
     .map((app) => {
-      const heroShot = app.screenshots?.[0];
-      const shotCount = app.screenshots?.length || 0;
+      const posterSrc = app.poster || app.screenshots?.[0]?.src || app.icon;
       const accent = escapeHtml(app.accent || "#6366f1");
       const { primary, secondary } = getAppTitleParts(app, lang);
+      const tagline = pickText(app.tagline, lang) || pickText(app.summary, lang);
       const categoryLabel = pickText(app.category, lang);
-      const statusLabel = pickText(app.status, lang) || (lang === "kn" ? "ಚಾಲನೆಯಲ್ಲಿದೆ" : "Live");
-      const summaryText = pickText(app.summary, lang);
-      const platforms = pickText(app.platforms, lang) || [];
-      const shotWord = shotCount === 1 ? t(lang, "screenshotSingular") : t(lang, "screenshotPlural");
 
       return `
-        <article class="app-card" style="--app-accent: ${accent}">
+        <article class="poster-card" style="--app-accent: ${accent}">
+          <div class="poster-art-wrap">
+            <button
+              type="button"
+              class="poster-trigger"
+              data-open-app="${escapeHtml(app.id)}"
+              aria-label="${escapeHtml(primary)} — ${escapeHtml(t(lang, "detailsAndGallery"))}"
+            >
+              <img
+                src="${escapeHtml(posterSrc)}"
+                alt="${escapeHtml(primary)}"
+                class="poster-art-img"
+                loading="lazy"
+              />
+            </button>
+            <span class="poster-cat-pill">${escapeHtml(categoryLabel)}</span>
+            <a
+              href="${escapeHtml(app.url)}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="poster-open-pill"
+              aria-label="${escapeHtml(t(lang, "launchApp", primary))}"
+            >
+              ${escapeHtml(t(lang, "openShort"))}
+            </a>
+          </div>
+
           <button
             type="button"
-            class="app-preview-btn"
+            class="poster-meta-btn"
             data-open-app="${escapeHtml(app.id)}"
-            aria-label="${escapeHtml(primary)} — ${escapeHtml(t(lang, "detailsAndGallery"))}"
           >
-            <img
-              src="${escapeHtml(heroShot?.src || app.icon)}"
-              alt="${escapeHtml(pickText(heroShot?.title, lang) || primary)}"
-              class="app-preview-img"
-              loading="lazy"
-            />
-            <span class="app-preview-overlay">
-              <span>${escapeHtml(categoryLabel)}</span>
-              <span>${shotCount} ${escapeHtml(shotWord)} · ${escapeHtml(t(lang, "viewLabel"))}</span>
-            </span>
+            <div class="poster-title-row">
+              <img src="${escapeHtml(app.icon)}" alt="" class="poster-mini-icon" width="28" height="28" />
+              <h2 class="poster-title">
+                <span>${escapeHtml(primary)}</span>
+                ${secondary ? `<span class="poster-secondary">${escapeHtml(secondary)}</span>` : ""}
+              </h2>
+            </div>
+            <p class="poster-tagline">${escapeHtml(tagline)}</p>
           </button>
-
-          <div class="app-card-body">
-            <div class="app-card-head">
-              <div class="app-identity">
-                <img src="${escapeHtml(app.icon)}" alt="${escapeHtml(primary)} icon" class="app-icon" width="48" height="48" />
-                <div class="app-title-group">
-                  <h3>
-                    ${escapeHtml(primary)}
-                    ${secondary ? `<span class="app-kannada">${escapeHtml(secondary)}</span>` : ""}
-                  </h3>
-                  <a href="${escapeHtml(app.url)}" target="_blank" rel="noopener noreferrer" class="app-domain-link">
-                    ${escapeHtml(app.domain)} ↗
-                  </a>
-                </div>
-              </div>
-              <span class="status-badge">${escapeHtml(statusLabel)}</span>
-            </div>
-
-            <p class="app-summary">${escapeHtml(summaryText)}</p>
-
-            <div class="chip-row">
-              ${platforms.map((p) => `<span class="chip">${escapeHtml(p)}</span>`).join("")}
-            </div>
-
-            <div class="app-card-actions">
-              <button type="button" class="btn btn-secondary btn-sm" data-open-app="${escapeHtml(app.id)}">
-                ${escapeHtml(t(lang, "detailsAndGallery"))}
-              </button>
-              <a
-                href="${escapeHtml(app.url)}"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn-sm app-launch-btn"
-              >
-                ${escapeHtml(t(lang, "openApp"))}
-              </a>
-            </div>
-          </div>
         </article>
       `;
     })
@@ -212,7 +172,7 @@ export function renderAppModal(modalBody, app, lang, { onOpenLightbox }) {
         <div class="app-identity">
           <img src="${escapeHtml(app.icon)}" alt="${escapeHtml(primary)} icon" class="app-icon" width="52" height="52" />
           <div class="app-title-group">
-            <h2 id="modalTitle" style="margin:0; font-size:1.5rem; font-weight:800;">
+            <h2 id="modalTitle" class="modal-app-title">
               ${escapeHtml(primary)}
               ${secondary ? `<span class="app-kannada">${escapeHtml(secondary)}</span>` : ""}
             </h2>
@@ -265,11 +225,11 @@ export function renderAppModal(modalBody, app, lang, { onOpenLightbox }) {
       <div class="modal-grid">
         <div>
           <h3 class="modal-section-title">${escapeHtml(t(lang, "modalOverview"))}</h3>
-          <p style="margin:0 0 1rem; color:var(--text-secondary); font-size:0.95rem;">
+          <p class="modal-overview-text">
             ${escapeHtml(description)}
           </p>
           <h3 class="modal-section-title">${escapeHtml(t(lang, "modalStack"))}</h3>
-          <div class="chip-row" style="margin-bottom:0;">
+          <div class="chip-row">
             ${platforms.map((p) => `<span class="chip">${escapeHtml(p)}</span>`).join("")}
             ${(app.stack || []).map((s) => `<span class="chip">${escapeHtml(s)}</span>`).join("")}
           </div>

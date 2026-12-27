@@ -63,6 +63,7 @@
         ]
       },
       "icon": "assets/apps/taranga/icon.png",
+      "poster": "assets/apps/taranga/poster.svg",
       "screenshots": [
         {
           "src": "assets/apps/taranga/screen-schedule.svg",
@@ -144,6 +145,7 @@
         ]
       },
       "icon": "assets/apps/smruthi/icon.svg",
+      "poster": "assets/apps/smruthi/poster.svg",
       "screenshots": [
         {
           "src": "assets/apps/smruthi/screen-journal.svg",
@@ -225,6 +227,7 @@
         ]
       },
       "icon": "assets/apps/nidhi/icon.svg",
+      "poster": "assets/apps/nidhi/poster.svg",
       "screenshots": [
         {
           "src": "assets/apps/nidhi/screen-cards.svg",
@@ -291,6 +294,7 @@
         ]
       },
       "icon": "assets/apps/vaani/icon.svg",
+      "poster": "assets/apps/vaani/poster.svg",
       "screenshots": [
         {
           "src": "assets/apps/vaani/screen-audio.svg",
@@ -372,6 +376,7 @@
         ]
       },
       "icon": "assets/apps/pustaka/icon.svg",
+      "poster": "assets/apps/pustaka/poster.svg",
       "screenshots": [
         {
           "src": "assets/apps/pustaka/screen-library.svg",
@@ -453,6 +458,7 @@
         ]
       },
       "icon": "assets/apps/inchara/icon.svg",
+      "poster": "assets/apps/inchara/poster.svg",
       "screenshots": [
         {
           "src": "assets/apps/inchara/screen-studio.svg",

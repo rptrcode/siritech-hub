@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <defs>
+    <linearGradient id="bg-nidhi" x1="0" y1="0" x2="640" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ECFDF5"/>
+      <stop offset="55%" stop-color="#A7F3D0"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="card-dark" x1="150" y1="140" x2="420" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#065F46"/>
+      <stop offset="100%" stop-color="#022C22"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Emerald Canvas -->
+  <rect width="640" height="400" fill="url(#bg-nidhi)"/>
+
+  <!-- Subtle Geometric Grid -->
+  <g stroke="#065F46" stroke-width="1.5" opacity="0.1">
+    <line x1="0" y1="100" x2="640" y2="100"/>
+    <line x1="0" y1="200" x2="640" y2="200"/>
+    <line x1="0" y1="300" x2="640" y2="300"/>
+    <line x1="160" y1="0" x2="160" y2="400"/>
+    <line x1="320" y1="0" x2="320" y2="400"/>
+    <line x1="480" y1="0" x2="480" y2="400"/>
+  </g>
+
+  <!-- Ground Shadow -->
+  <ellipse cx="320" cy="336" rx="184" ry="17" fill="#064E3B" opacity="0.18"/>
+
+  <!-- Back Analytics Sheet -->
+  <rect x="278" y="68" width="224" height="196" rx="22" fill="#FFFFFF" stroke="#022C22" stroke-width="3.5"/>
+  <!-- Rising Bars -->
+  <rect x="312" y="176" width="28" height="58" rx="8" fill="#A7F3D0" stroke="#022C22" stroke-width="2.5"/>
+  <rect x="354" y="148" width="28" height="86" rx="8" fill="#34D399" stroke="#022C22" stroke-width="2.5"/>
+  <rect x="396" y="122" width="28" height="112" rx="8" fill="#10B981" stroke="#022C22" stroke-width="2.5"/>
+  <rect x="438" y="96" width="28" height="138" rx="8" fill="#059669" stroke="#022C22" stroke-width="2.5"/>
+
+  <!-- Front Bank / Credit Card -->
+  <rect x="132" y="146" width="272" height="170" rx="24" fill="url(#card-dark)" stroke="#022C22" stroke-width="4"/>
+  <!-- Gold Chip -->
+  <rect x="162" y="176" width="44" height="32" rx="8" fill="#FCD34D" stroke="#022C22" stroke-width="2.5"/>
+  <line x1="162" y1="192" x2="206" y2="192" stroke="#022C22" stroke-width="2"/>
+  <line x1="184" y1="176" x2="184" y2="208" stroke="#022C22" stroke-width="2"/>
+  <!-- Card Masked Digits -->
+  <g fill="#A7F3D0" opacity="0.85">
+    <circle cx="170" cy="246" r="4.5"/><circle cx="184" cy="246" r="4.5"/><circle cx="198" cy="246" r="4.5"/><circle cx="212" cy="246" r="4.5"/>
+    <circle cx="240" cy="246" r="4.5"/><circle cx="254" cy="246" r="4.5"/><circle cx="268" cy="246" r="4.5"/><circle cx="282" cy="246" r="4.5"/>
+  </g>
+  <rect x="162" y="274" width="96" height="11" rx="5.5" fill="#34D399" opacity="0.65"/>
+
+  <!-- Rupee Coin Medallion -->
+  <circle cx="448" cy="264" r="54" fill="#FDE047" stroke="#022C22" stroke-width="4"/>
+  <circle cx="448" cy="264" r="42" fill="#FACC15" stroke="#022C22" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <text x="448" y="284" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="56" font-weight="800" fill="#022C22">₹</text>
+</svg>

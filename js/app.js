@@ -4,7 +4,6 @@ import {
   renderAppsGrid,
   renderFilterPills,
   renderGalleryGrid,
-  renderHeroStats,
 } from "./render.js";
 
 const THEME_KEY = "siritech_theme";
@@ -23,8 +22,8 @@ const state = {
 };
 
 const els = {
-  siteDescription: document.getElementById("siteDescription"),
-  heroStats: document.getElementById("heroStats"),
+  siteTagline: document.getElementById("siteTagline"),
+  aboutDescription: document.getElementById("aboutDescription"),
   searchInput: document.getElementById("searchInput"),
   categoryFilters: document.getElementById("categoryFilters"),
   appsGrid: document.getElementById("appsGrid"),
@@ -34,9 +33,16 @@ const els = {
   galleryGrid: document.getElementById("galleryGrid"),
   themeToggle: document.getElementById("themeToggle"),
   langButtons: document.querySelectorAll("[data-lang-btn]"),
+  openGalleryBtn: document.getElementById("openGalleryBtn"),
+  openAboutBtn: document.getElementById("openAboutBtn"),
+  footerAboutBtn: document.getElementById("footerAboutBtn"),
   appModal: document.getElementById("appModal"),
   modalBody: document.getElementById("modalBody"),
   closeModalBtn: document.getElementById("closeModalBtn"),
+  galleryModal: document.getElementById("galleryModal"),
+  closeGalleryBtn: document.getElementById("closeGalleryBtn"),
+  aboutModal: document.getElementById("aboutModal"),
+  closeAboutBtn: document.getElementById("closeAboutBtn"),
   lightbox: document.getElementById("lightbox"),
   lightboxImg: document.getElementById("lightboxImg"),
   lightboxAppBadge: document.getElementById("lightboxAppBadge"),
@@ -48,13 +54,18 @@ const els = {
   lightboxNext: document.getElementById("lightboxNext"),
 };
 
+function syncBodyModalLock() {
+  const anyOpen =
+    !els.appModal.hidden ||
+    !els.galleryModal.hidden ||
+    !els.aboutModal.hidden ||
+    !els.lightbox.hidden;
+  document.body.classList.toggle("modal-open", anyOpen);
+}
+
 function initTheme() {
   const saved = localStorage.getItem(THEME_KEY);
-  const preferred =
-    saved ||
-    (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches
-      ? "light"
-      : "dark");
+  const preferred = saved === "dark" || saved === "light" ? saved : "light";
   applyTheme(preferred);
 
   els.themeToggle.addEventListener("click", () => {
@@ -104,8 +115,11 @@ function applyLanguageChrome() {
     }
   });
 
-  if (state.site?.description && els.siteDescription) {
-    els.siteDescription.textContent = pickText(state.site.description, lang);
+  if (state.site?.tagline && els.siteTagline) {
+    els.siteTagline.textContent = pickText(state.site.tagline, lang);
+  }
+  if (state.site?.description && els.aboutDescription) {
+    els.aboutDescription.textContent = pickText(state.site.description, lang);
   }
 
   els.langButtons.forEach((btn) => {
@@ -211,7 +225,6 @@ function refreshGallery() {
 }
 
 function rerenderAll() {
-  renderHeroStats(els.heroStats, state.apps, state.lang);
   refreshApps();
   refreshGallery();
 
@@ -233,16 +246,37 @@ function openAppModal(appId) {
   state.activeModalAppId = appId;
   renderAppModal(els.modalBody, app, state.lang, { onOpenLightbox: openLightbox });
   els.appModal.hidden = false;
-  document.body.classList.add("modal-open");
+  syncBodyModalLock();
   els.closeModalBtn.focus();
 }
 
 function closeAppModal() {
   els.appModal.hidden = true;
   state.activeModalAppId = null;
-  if (els.lightbox.hidden) {
-    document.body.classList.remove("modal-open");
-  }
+  syncBodyModalLock();
+}
+
+function openGalleryModal() {
+  refreshGallery();
+  els.galleryModal.hidden = false;
+  syncBodyModalLock();
+  els.closeGalleryBtn.focus();
+}
+
+function closeGalleryModal() {
+  els.galleryModal.hidden = true;
+  syncBodyModalLock();
+}
+
+function openAboutModal() {
+  els.aboutModal.hidden = false;
+  syncBodyModalLock();
+  els.closeAboutBtn.focus();
+}
+
+function closeAboutModal() {
+  els.aboutModal.hidden = true;
+  syncBodyModalLock();
 }
 
 function openLightbox(items, index = 0) {
@@ -251,15 +285,13 @@ function openLightbox(items, index = 0) {
   state.lightboxIndex = index;
   updateLightboxView();
   els.lightbox.hidden = false;
-  document.body.classList.add("modal-open");
+  syncBodyModalLock();
   els.lightboxClose.focus();
 }
 
 function closeLightbox() {
   els.lightbox.hidden = true;
-  if (els.appModal.hidden) {
-    document.body.classList.remove("modal-open");
-  }
+  syncBodyModalLock();
 }
 
 function stepLightbox(delta) {
@@ -309,6 +341,19 @@ function wireEvents() {
     refreshApps();
   });
 
+  els.openGalleryBtn.addEventListener("click", openGalleryModal);
+  els.closeGalleryBtn.addEventListener("click", closeGalleryModal);
+  els.galleryModal.addEventListener("click", (event) => {
+    if (event.target === els.galleryModal) closeGalleryModal();
+  });
+
+  els.openAboutBtn.addEventListener("click", openAboutModal);
+  els.footerAboutBtn.addEventListener("click", openAboutModal);
+  els.closeAboutBtn.addEventListener("click", closeAboutModal);
+  els.aboutModal.addEventListener("click", (event) => {
+    if (event.target === els.aboutModal) closeAboutModal();
+  });
+
   els.closeModalBtn.addEventListener("click", closeAppModal);
   els.appModal.addEventListener("click", (event) => {
     if (event.target === els.appModal) closeAppModal();
@@ -330,6 +375,14 @@ function wireEvents() {
     }
     if (!els.appModal.hidden && event.key === "Escape") {
       closeAppModal();
+      return;
+    }
+    if (!els.galleryModal.hidden && event.key === "Escape") {
+      closeGalleryModal();
+      return;
+    }
+    if (!els.aboutModal.hidden && event.key === "Escape") {
+      closeAboutModal();
     }
   });
 }

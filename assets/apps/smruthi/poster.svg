@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <defs>
+    <linearGradient id="bg-smruthi" x1="0" y1="0" x2="640" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EEF2FF"/>
+      <stop offset="55%" stop-color="#E0E7FF"/>
+      <stop offset="100%" stop-color="#A5B4FC"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft Indigo Canvas -->
+  <rect width="640" height="400" fill="url(#bg-smruthi)"/>
+
+  <!-- Decorative Soft Shapes -->
+  <circle cx="110" cy="88" r="48" fill="#C7D2FE" opacity="0.65"/>
+  <circle cx="546" cy="316" r="64" fill="#818CF8" opacity="0.25"/>
+
+  <!-- Ground Shadow -->
+  <ellipse cx="305" cy="340" rx="176" ry="16" fill="#312E81" opacity="0.14"/>
+
+  <!-- Back Journal Page (Tilted) -->
+  <rect x="172" y="70" width="248" height="258" rx="22" fill="#C7D2FE" stroke="#1E1B4B" stroke-width="3.5" transform="rotate(-5 296 199)"/>
+
+  <!-- Main Journal Card -->
+  <rect x="166" y="68" width="256" height="260" rx="22" fill="#FFFFFF" stroke="#1E1B4B" stroke-width="3.5"/>
+  <!-- Spine Accent -->
+  <rect x="166" y="68" width="26" height="260" rx="12" fill="#6366F1" stroke="#1E1B4B" stroke-width="3.5"/>
+  <!-- Bookmark Ribbon -->
+  <path d="M366 68 H392 V116 L379 104 L366 116 Z" fill="#F59E0B" stroke="#1E1B4B" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Journal Header & Lines -->
+  <rect x="214" y="96" width="96" height="14" rx="7" fill="#1E1B4B"/>
+  <rect x="214" y="122" width="166" height="9" rx="4.5" fill="#CBD5E1"/>
+  <rect x="214" y="142" width="144" height="9" rx="4.5" fill="#CBD5E1"/>
+  <rect x="214" y="162" width="158" height="9" rx="4.5" fill="#CBD5E1"/>
+
+  <!-- Habit Streak Row inside Journal -->
+  <rect x="212" y="196" width="184" height="50" rx="14" fill="#EEF2FF" stroke="#1E1B4B" stroke-width="2.5"/>
+  <g>
+    <circle cx="236" cy="221" r="10" fill="#4F46E5" stroke="#1E1B4B" stroke-width="2.2"/>
+    <circle cx="264" cy="221" r="10" fill="#4F46E5" stroke="#1E1B4B" stroke-width="2.2"/>
+    <circle cx="292" cy="221" r="10" fill="#4F46E5" stroke="#1E1B4B" stroke-width="2.2"/>
+    <circle cx="320" cy="221" r="10" fill="#10B981" stroke="#1E1B4B" stroke-width="2.2"/>
+    <circle cx="348" cy="221" r="10" fill="#FFFFFF" stroke="#1E1B4B" stroke-width="2.2"/>
+    <circle cx="376" cy="221" r="10" fill="#FFFFFF" stroke="#1E1B4B" stroke-width="2.2"/>
+  </g>
+  <!-- Checkmark on active streak -->
+  <path d="M316 221 L319 224 L325 217" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Floating Voice Note Pill -->
+  <rect x="348" y="252" width="174" height="60" rx="18" fill="#1E1B4B" stroke="#1E1B4B" stroke-width="3"/>
+  <circle cx="378" cy="282" r="15" fill="#818CF8"/>
+  <path d="M378 274 V285 M373 281 A5 5 0 0 0 383 281 M378 286 V290" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Voice Waveform -->
+  <g stroke="#E0E7FF" stroke-width="4" stroke-linecap="round">
+    <line x1="408" y1="276" x2="408" y2="288"/>
+    <line x1="420" y1="268" x2="420" y2="296"/>
+    <line x1="432" y1="273" x2="432" y2="291"/>
+    <line x1="444" y1="264" x2="444" y2="300"/>
+    <line x1="456" y1="272" x2="456" y2="292"/>
+    <line x1="468" y1="269" x2="468" y2="295"/>
+    <line x1="480" y1="276" x2="480" y2="288"/>
+    <line x1="492" y1="279" x2="492" y2="285"/>
+  </g>
+
+  <!-- Floating Mood Sparkle Badge -->
+  <rect x="444" y="96" width="66" height="66" rx="18" fill="#FEF3C7" stroke="#1E1B4B" stroke-width="3" transform="rotate(8 477 129)"/>
+  <circle cx="477" cy="129" r="14" fill="#F59E0B" stroke="#1E1B4B" stroke-width="2.5"/>
+  <path d="M477 104 V110 M477 148 V154 M452 129 H458 M496 129 H502" stroke="#1E1B4B" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

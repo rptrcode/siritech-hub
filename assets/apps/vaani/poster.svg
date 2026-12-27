@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <defs>
+    <linearGradient id="bg-vaani" x1="0" y1="0" x2="640" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F0F9FF"/>
+      <stop offset="55%" stop-color="#BAE6FD"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="puck-body" x1="210" y1="180" x2="430" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sky Blue Canvas -->
+  <rect width="640" height="400" fill="url(#bg-vaani)"/>
+
+  <!-- Concentric Acoustic Ripples -->
+  <circle cx="320" cy="222" r="142" stroke="#0284C7" stroke-width="3.5" stroke-dasharray="10 10" opacity="0.28"/>
+  <circle cx="320" cy="222" r="186" stroke="#0284C7" stroke-width="3" opacity="0.16"/>
+
+  <!-- Orbiting Science News Planet -->
+  <g transform="translate(482 108)">
+    <circle cx="0" cy="0" r="28" fill="#FDE047" stroke="#0F172A" stroke-width="3.5"/>
+    <ellipse cx="0" cy="0" rx="46" ry="13" stroke="#0F172A" stroke-width="3.5" transform="rotate(-18)"/>
+  </g>
+
+  <!-- Floating Smart Home Toggle Pill -->
+  <rect x="108" y="88" width="108" height="48" rx="24" fill="#FFFFFF" stroke="#0F172A" stroke-width="3.5"/>
+  <circle cx="190" cy="112" r="16" fill="#38BDF8" stroke="#0F172A" stroke-width="3"/>
+  <path d="M134 114 L144 104 L154 114 M137 112 V120 H151 V112" stroke="#0F172A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Speaker Shadow -->
+  <ellipse cx="320" cy="322" rx="124" ry="20" fill="#0C4A6E" opacity="0.22"/>
+
+  <!-- Echo-Style Smart Speaker Sphere/Puck -->
+  <circle cx="320" cy="224" r="96" fill="url(#puck-body)" stroke="#020617" stroke-width="4"/>
+  <!-- Fabric Texture Dots -->
+  <g fill="#475569" opacity="0.45">
+    <circle cx="272" cy="204" r="3"/><circle cx="292" cy="204" r="3"/><circle cx="312" cy="204" r="3"/><circle cx="332" cy="204" r="3"/><circle cx="352" cy="204" r="3"/><circle cx="372" cy="204" r="3"/>
+    <circle cx="262" cy="224" r="3"/><circle cx="282" cy="224" r="3"/><circle cx="302" cy="224" r="3"/><circle cx="322" cy="224" r="3"/><circle cx="342" cy="224" r="3"/><circle cx="362" cy="224" r="3"/><circle cx="382" cy="224" r="3"/>
+    <circle cx="272" cy="244" r="3"/><circle cx="292" cy="244" r="3"/><circle cx="312" cy="244" r="3"/><circle cx="332" cy="244" r="3"/><circle cx="352" cy="244" r="3"/><circle cx="372" cy="244" r="3"/>
+  </g>
+  <!-- Glowing Cyan Alexa Light Ring -->
+  <path d="M236 270 Q320 304 404 270" stroke="#38BDF8" stroke-width="9" stroke-linecap="round"/>
+  <path d="M254 276 Q320 300 386 276" stroke="#E0F2FE" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Top Controls on Speaker -->
+  <circle cx="302" cy="162" r="5" fill="#94A3B8"/>
+  <circle cx="320" cy="158" r="5" fill="#38BDF8"/>
+  <circle cx="338" cy="162" r="5" fill="#94A3B8"/>
+
+  <!-- Floating Play Badge -->
+  <rect x="444" y="256" width="96" height="44" rx="22" fill="#FFFFFF" stroke="#0F172A" stroke-width="3"/>
+  <polygon points="468,270 468,286 482,278" fill="#0284C7"/>
+  <g stroke="#0F172A" stroke-width="3.5" stroke-linecap="round">
+    <line x1="494" y1="274" x2="494" y2="282"/>
+    <line x1="504" y1="268" x2="504" y2="288"/>
+    <line x1="514" y1="272" x2="514" y2="284"/>
+  </g>
+</svg>
